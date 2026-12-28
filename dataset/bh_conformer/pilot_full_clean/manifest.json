@@ -1,0 +1,100 @@
+{
+  "schema": "bh_conformer.pilot_full_clean.staged.v1",
+  "purpose": "Staged input for notebook/bh_conformer/pilot_full_clean/build_pilot_npy.py",
+  "source_dataset": "units_dataset_pilot_full_clean",
+  "source_schema": "bh_conformer.units_dataset.v1",
+  "staged_parquet": {
+    "path": "dataset/bh_conformer/pilot_full_clean/units_records.parquet",
+    "sha256": "a97122658f7c4c63c7ee8c31d25e935a3eddbd2289db7d343bdf7a53c310f9ce",
+    "bytes": 12019404,
+    "n_rows": 4117,
+    "n_columns": 33,
+    "columns": [
+      "conformer_id",
+      "graph_id",
+      "ligand_id",
+      "ligand_class",
+      "split",
+      "template",
+      "ts_class",
+      "is_ts",
+      "smiles",
+      "units_smiles",
+      "n_atoms",
+      "n_fragments",
+      "charge",
+      "multiplicity",
+      "reactive_atom_indexes",
+      "input_reactive_atom_indexes",
+      "reactive_atom_source",
+      "symbols",
+      "coords",
+      "sdf_file",
+      "xyz_file",
+      "paired_graph_id",
+      "sp_pending",
+      "uma_opt_skipped",
+      "uma_converged",
+      "geometry_level",
+      "opt_conv_tier",
+      "ts_status",
+      "dataset_gate",
+      "uma_energy_ha",
+      "orca_energy_ha",
+      "smiles_to_input_order",
+      "partner_atom_range"
+    ]
+  },
+  "row_count": 4117,
+  "split_counts": {
+    "test": 472,
+    "train": 3092,
+    "val": 553
+  },
+  "derived_columns": {
+    "smiles_to_input_order": "list[int] of length = AddHs atom count; smiles_to_input_order[i] is the staged parquet position of atom i of Chem.AddHs(Chem.MolFromSmiles(smiles)) (AddHs order -> staged parquet order; RDKit DATIVE bonds kept). For DEP-TS records the external base partner fragment (AddHs order) is appended after the AddHs atom block in the upstream export and is excluded from this map (covered by partner_atom_range).",
+    "partner_atom_range": "null, or [start, end) covering the external base partner fragment in staged atom order; present only on DEP-TS-tBuO (tBuO, 14 atoms) and DEP-TS-MTBD (MTBD, 26 atoms) records."
+  },
+  "renamed_columns": {
+    "coords_uma": "coords"
+  },
+  "provenance_columns_kept": [
+    "opt_conv_tier",
+    "geometry_level",
+    "dataset_gate"
+  ],
+  "counts": {
+    "n_with_dative_smiles": 3975,
+    "n_with_partner_atom_range": 799,
+    "n_partner_by_class": {
+      "DEP-TS-tBuO": 429,
+      "DEP-TS-MTBD": 370
+    },
+    "n_template_L": 142
+  },
+  "excluded_note": "excluded_records.jsonl lists upstream-excluded candidate graphs (not part of the 4,117 staged rows).",
+  "builder_rules": {
+    "script": "notebook/bh_conformer/pilot_full_clean/build_pilot_npy.py",
+    "mol_rebuild": "units_smiles (removeHs=False) rebuilt to staged order, then each Pd DATIVE bond from AddHs(MolFromSmiles(smiles)) is added at (smiles_to_input_order[begin], smiles_to_input_order[end]); DEP-TS partner fragment sits at partner_atom_range (validated against symbols)",
+    "template_L_reactive_atoms": "set reactive_atoms to 20 x -1 (parquet reactive_atom_indexes unchanged)",
+    "rc_geometry": "generate_rc_geometry_indices(max_bond_num=25, max_angle_num=25); k=7 cap: 10 of 35 angle triplets dropped for 1,121 records",
+    "link_rc": false,
+    "data_enhance": false,
+    "bond_type_columns": 5,
+    "pd_dative_bond_type_index": 4
+  },
+  "not_staged": [
+    "sdfs/",
+    "xyzs/",
+    "units_records.jsonl",
+    "units_records.csv",
+    "units_bench_manifest.json",
+    "pyg_raw/",
+    "bh_dm_inputs/"
+  ],
+  "generated_outputs": {
+    "dataset_summary": "dataset/bh_conformer/pilot_full_clean/dataset_summary.json",
+    "excluded_records": "dataset/bh_conformer/pilot_full_clean/excluded_records.jsonl",
+    "units_verify_report": "dataset/bh_conformer/pilot_full_clean/verify/units_verify_report.json"
+  }
+}

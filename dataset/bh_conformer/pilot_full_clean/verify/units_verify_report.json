@@ -1,0 +1,132 @@
+{
+  "schema": "bh_conformer.units_verify.v1",
+  "verified_at": "2026-12-24T08:42:36Z",
+  "dataset_dir": "<source-dir>",
+  "n_total_records": 4117,
+  "shims": {
+    "molop": "stubbed_pure_rdkit",
+    "radius_graph": "pure_torch_shim",
+    "triplets": "pure_torch_shim"
+  },
+  "sampling": {},
+  "pyg_and_train": {
+    "pyg_splits": {
+      "all": {
+        "npy_file": "<source-dir>/pyg_raw/bh_all_0.npy",
+        "n_graphs": 4117,
+        "total_nodes": 456158,
+        "total_edges": 935686,
+        "x_feat_dims": [
+          [
+            11
+          ]
+        ],
+        "edge_attr_dims": [
+          [
+            5
+          ]
+        ],
+        "n_with_reactive_mask": 4117,
+        "n_nonfinite": 0,
+        "pyg_load_ok": true
+      },
+      "test": {
+        "npy_file": "<source-dir>/pyg_raw/bh_test_0.npy",
+        "n_graphs": 472,
+        "total_nodes": 50971,
+        "total_edges": 104226,
+        "x_feat_dims": [
+          [
+            11
+          ]
+        ],
+        "edge_attr_dims": [
+          [
+            5
+          ]
+        ],
+        "n_with_reactive_mask": 472,
+        "n_nonfinite": 0,
+        "pyg_load_ok": true
+      },
+      "train": {
+        "npy_file": "<source-dir>/pyg_raw/bh_train_0.npy",
+        "n_graphs": 3092,
+        "total_nodes": 341308,
+        "total_edges": 699686,
+        "x_feat_dims": [
+          [
+            11
+          ]
+        ],
+        "edge_attr_dims": [
+          [
+            5
+          ]
+        ],
+        "n_with_reactive_mask": 3092,
+        "n_nonfinite": 0,
+        "pyg_load_ok": true
+      },
+      "val": {
+        "npy_file": "<source-dir>/pyg_raw/bh_val_0.npy",
+        "n_graphs": 553,
+        "total_nodes": 63879,
+        "total_edges": 131774,
+        "x_feat_dims": [
+          [
+            11
+          ]
+        ],
+        "edge_attr_dims": [
+          [
+            5
+          ]
+        ],
+        "n_with_reactive_mask": 553,
+        "n_nonfinite": 0,
+        "pyg_load_ok": true
+      }
+    },
+    "all_splits_clean": true,
+    "train_smoke": {
+      "skipped": false,
+      "model_tag": "units_hiegnn",
+      "device": "NVIDIA RTX 5880 Ada Generation",
+      "dataset_split_used": "train",
+      "n_graphs_in_split": 3092,
+      "batch_size": 2,
+      "steps_completed": 2,
+      "total_wall_s": 0.991,
+      "peak_vram_mb": 7804.8,
+      "all_losses_finite": true,
+      "step_logs": [
+        {
+          "step": 0,
+          "epoch": 0,
+          "batch_graphs": 2,
+          "batch_nodes": 135,
+          "total_loss": 28.714504,
+          "nll": 28.714504,
+          "l2_error": 57.416908,
+          "rc_loss": 0.0,
+          "grad_norm": 80.0301,
+          "wall_s": 0.6371
+        },
+        {
+          "step": 1,
+          "epoch": 0,
+          "batch_graphs": 2,
+          "batch_nodes": 179,
+          "total_loss": 35.509605,
+          "nll": 35.509605,
+          "l2_error": 71.001511,
+          "rc_loss": 0.0,
+          "grad_norm": 150.6455,
+          "wall_s": 0.3508
+        }
+      ]
+    }
+  },
+  "all_passed": true
+}
