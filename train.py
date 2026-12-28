@@ -5,7 +5,8 @@ from torch.utils.data.distributed import DistributedSampler
 from units.data import MultiDataset,get_idx_split,get_fnidx_split,MultiDatasetV2,MultiDataset1x
 from copy import deepcopy
 from torch_geometric.data import DataLoader
-from units.utils import get_optim,Queue,EMA,setup_logger,str_to_bool,Args
+from units.utils import get_optim,Queue,EMA,setup_logger,str_to_bool,Args,load_checkpoint,apply_encoder_freezing,release_frozen_encoders
+from units.finetune_config import apply_finetune_defaults,validate_finetune_config
 from units.en_diffusion import EnVariationalDiffusion
 from units.egnn.model import EGNN_dynamics_DiffMM
 from units.hiegnn.model import HiEGNN_dynamics_DiffMM
@@ -41,11 +42,24 @@ if distributed:
 else:
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     
+def build_dataset(args, name_regrex):
+    if args.dataset_type == 1:
+        return MultiDataset(root=args.dataset_path, name_regrex=name_regrex)
+    elif args.dataset_type == 2:
+        return MultiDatasetV2(root=args.dataset_path, name_regrex=name_regrex, link_rc=args.link_rc,
+                              data_enhance=args.data_enhance)
+    elif args.dataset_type == 3:
+        return MultiDataset1x(root=args.dataset_path, name_regrex=name_regrex, link_rc=args.link_rc,
+                              iptgraph_type=args.iptgraph_type)
+    else:
+        raise ValueError(f"Unsupported dataset_type: {args.dataset_type}")
+
+
 def main():
 
     parser = argparse.ArgumentParser()
     parser.add_argument('--config_file', type=str, default='config.json')
-    
+
     args_ = parser.parse_args()
     config_file = args_.config_file
     if config_file.endswith('.json'):
@@ -55,9 +69,11 @@ def main():
         args = np.load(config_file,allow_pickle=True).item()
     else:
         raise ValueError("config_file must be .json or .npy")
-    
+
     args = Args(**args)
-    
+    apply_finetune_defaults(args)
+    validate_finetune_config(args)
+
     if args.dynamic_type == 'egnn' and args.time_embed_dim != 1:
         raise ValueError("When use 'egnn', time_embed_dim should be 1")
     if not args.use_context and args.context_node_nf > 0:
@@ -67,67 +83,75 @@ def main():
     if args.link_rc and args.dataset_type == 1:
         raise ValueError("When use link_rc, dataset should be type 2")
     
-    if args.dataset_type == 1:
-        dataset = MultiDataset(root=args.dataset_path,name_regrex=args.name_regrex)
-    elif args.dataset_type == 2:
-        dataset = MultiDatasetV2(root=args.dataset_path,name_regrex=args.name_regrex,link_rc=args.link_rc,
-                                 data_enhance=args.data_enhance)
-    elif args.dataset_type == 3:
-        dataset = MultiDataset1x(root=args.dataset_path,name_regrex=args.name_regrex,link_rc=args.link_rc,
-                                 iptgraph_type=args.iptgraph_type)
-        
-    sf_index = list(range(len(dataset)))
-    np.random.seed(args.seed)
-    np.random.shuffle(sf_index)
-    if args.data_truncated > 0:
-        dataset = dataset[sf_index[:args.data_truncated]]
-    else:
-        dataset = dataset[sf_index]
-    if not args.specific_test:
+    if args.validation_name_regrex != "":
+        # Explicit train / validation / test files: no random splitting.
         if rank == 0:
-            print("[INFO] Splitting dataset into train, valid and test")
-            print(len(dataset))
-        if not args.data_enhance:
-            split_ids_map = get_idx_split(len(dataset), 
-                                        int(args.train_ratio*len(dataset)), 
-                                        int(args.valid_ratio*len(dataset)), 
-                                        args.seed)
-        else:
-            dataset[0]
-            split_ids_map = get_fnidx_split(dataset.data.fn_id,
-                                            args.train_ratio,
-                                            args.valid_ratio,
-                                            args.seed)
-        train_dataset = dataset[split_ids_map['train']]
-        valid_dataset = dataset[split_ids_map['valid']]
-        test_dataset = dataset[split_ids_map['test']]
+            print("[INFO] Loading train, valid and test datasets from explicit name_regrex files")
+        train_dataset = build_dataset(args, args.name_regrex)
+        valid_dataset = build_dataset(args, args.validation_name_regrex)
+        test_dataset = build_dataset(args, args.test_name_regrex)
     else:
-        assert args.test_name_regrex != ''
-        if rank == 0:
-            print("[INFO] Splitting dataset into train, valid. Test is specified")
-        assert abs(args.train_ratio + args.valid_ratio - 1.0) < 1e-6
-        if not args.data_enhance:
-            split_ids_map = get_idx_split(len(dataset), 
-                                        int(args.train_ratio*len(dataset)), 
-                                        int(args.valid_ratio*len(dataset)), 
-                                        args.seed)
-        else:
-            dataset[0]
-            split_ids_map = get_fnidx_split(dataset.data.fn_id,
-                                            args.train_ratio,
-                                            args.valid_ratio,
-                                            args.seed)
-            
-        train_dataset = dataset[split_ids_map['train']]
-        valid_dataset = dataset[split_ids_map['valid']]
         if args.dataset_type == 1:
-            test_dataset = MultiDataset(root=args.dataset_path, name_regrex=args.test_name_regrex)
+            dataset = MultiDataset(root=args.dataset_path,name_regrex=args.name_regrex)
         elif args.dataset_type == 2:
-            test_dataset = MultiDatasetV2(root=args.dataset_path, name_regrex=args.test_name_regrex, link_rc=args.link_rc,
-                                          data_enhance=args.data_enhance)
+            dataset = MultiDatasetV2(root=args.dataset_path,name_regrex=args.name_regrex,link_rc=args.link_rc,
+                                     data_enhance=args.data_enhance)
         elif args.dataset_type == 3:
-            test_dataset = MultiDataset1x(root=args.dataset_path, name_regrex=args.test_name_regrex, link_rc=args.link_rc,
-                                          iptgraph_type=args.iptgraph_type)
+            dataset = MultiDataset1x(root=args.dataset_path,name_regrex=args.name_regrex,link_rc=args.link_rc,
+                                     iptgraph_type=args.iptgraph_type)
+
+        sf_index = list(range(len(dataset)))
+        np.random.seed(args.seed)
+        np.random.shuffle(sf_index)
+        if args.data_truncated > 0:
+            dataset = dataset[sf_index[:args.data_truncated]]
+        else:
+            dataset = dataset[sf_index]
+        if not args.specific_test:
+            if rank == 0:
+                print("[INFO] Splitting dataset into train, valid and test")
+                print(len(dataset))
+            if not args.data_enhance:
+                split_ids_map = get_idx_split(len(dataset),
+                                            int(args.train_ratio*len(dataset)),
+                                            int(args.valid_ratio*len(dataset)),
+                                            args.seed)
+            else:
+                dataset[0]
+                split_ids_map = get_fnidx_split(dataset.data.fn_id,
+                                                args.train_ratio,
+                                                args.valid_ratio,
+                                                args.seed)
+            train_dataset = dataset[split_ids_map['train']]
+            valid_dataset = dataset[split_ids_map['valid']]
+            test_dataset = dataset[split_ids_map['test']]
+        else:
+            assert args.test_name_regrex != ''
+            if rank == 0:
+                print("[INFO] Splitting dataset into train, valid. Test is specified")
+            assert abs(args.train_ratio + args.valid_ratio - 1.0) < 1e-6
+            if not args.data_enhance:
+                split_ids_map = get_idx_split(len(dataset),
+                                            int(args.train_ratio*len(dataset)),
+                                            int(args.valid_ratio*len(dataset)),
+                                            args.seed)
+            else:
+                dataset[0]
+                split_ids_map = get_fnidx_split(dataset.data.fn_id,
+                                                args.train_ratio,
+                                                args.valid_ratio,
+                                                args.seed)
+
+            train_dataset = dataset[split_ids_map['train']]
+            valid_dataset = dataset[split_ids_map['valid']]
+            if args.dataset_type == 1:
+                test_dataset = MultiDataset(root=args.dataset_path, name_regrex=args.test_name_regrex)
+            elif args.dataset_type == 2:
+                test_dataset = MultiDatasetV2(root=args.dataset_path, name_regrex=args.test_name_regrex, link_rc=args.link_rc,
+                                              data_enhance=args.data_enhance)
+            elif args.dataset_type == 3:
+                test_dataset = MultiDataset1x(root=args.dataset_path, name_regrex=args.test_name_regrex, link_rc=args.link_rc,
+                                              iptgraph_type=args.iptgraph_type)
 
     # Create distributed samplers for train dataset
     if distributed:
@@ -253,7 +277,15 @@ def main():
 
     model = unitsgen.to(device)
 
-    optim = get_optim(args.learning_rate, model, args.optimizer_type)
+    # Startup order: build model -> load checkpoint (if set) -> freeze encoders
+    # -> optimizer + scheduler -> DDP -> EMA deepcopy.
+    if args.init_checkpoint is not None:
+        load_checkpoint(model, args.init_checkpoint, device)
+
+    apply_encoder_freezing(args, model)
+
+    optim = get_optim(args.learning_rate, model, args.optimizer_type,
+                      encoder_learning_rate=args.encoder_learning_rate)
 
     if args.scheduler_type.lower() == "steplr":
         scheduler = StepLR(optim, step_size=args.steplr_step_size, gamma=args.steplr_gamma)
@@ -348,28 +380,24 @@ def main():
         # Set epoch for distributed sampler
         if distributed:
             train_dataloader.sampler.set_epoch(epoch)
-        
+
+        # Progressive unfreezing: epoch k (= args.unfreeze_epoch) starts training
+        # the encoders frozen from the start.
+        if args.unfreeze_epoch is not None and epoch == args.unfreeze_epoch:
+            release_frozen_encoders(args, model, optim, scheduler)
+
         best_nll,best_loss = train_epoch(args=args, loader=train_dataloader, epoch=epoch, model=model, model_dp=model_dp,
                     model_ema=model_ema, ema=ema, optim=optim, scheduler=scheduler, gradnorm_queue=gradnorm_queue,device=device,best_nll=best_nll,
                     best_loss=best_loss,save_path=save_path,tot_epoch=args.n_epochs)
-        
-        # Only rank 0 performs validation and testing
-        if rank == 0:
-            best_nll_val, best_loss_val, best_rcloss_val = test(args, loader=valid_dataloader, epoch=epoch, model_dp=model_dp, model_ema=model_ema, 
-                                                   optim=optim, scheduler=scheduler, device=device, best_nll=best_nll_val, best_loss=best_loss_val, 
-                                                   best_rcloss=best_rcloss_val,save_path=save_path, tot_epoch=args.n_epochs, mode='validation')
-            best_nll_test, best_loss_test, best_rcloss_test = test(args, loader=test_dataloader, epoch=epoch, model_dp=model_dp, model_ema=model_ema, 
-                                                 optim=optim, scheduler=scheduler, device=device, best_nll=best_nll_test, best_loss=best_loss_test, 
-                                                 best_rcloss=best_rcloss_test,save_path=save_path, tot_epoch=args.n_epochs, mode='test')
-        else:
-            # Non-rank 0 processes still need to run test to maintain synchronization
-            # but they don't save or log
-            _ = test(args, loader=valid_dataloader, epoch=epoch, model_dp=model_dp, model_ema=model_ema, 
-                     optim=optim, scheduler=scheduler, device=device, best_nll=best_nll_val, best_loss=best_loss_val, 
-                     best_rcloss=best_rcloss_val,save_path=save_path, tot_epoch=args.n_epochs, mode='validation')
-            _ = test(args, loader=test_dataloader, epoch=epoch, model_dp=model_dp, model_ema=model_ema, 
-                     optim=optim, scheduler=scheduler, device=device, best_nll=best_nll_test, best_loss=best_loss_test, 
-                     best_rcloss=best_rcloss_test,save_path=save_path, tot_epoch=args.n_epochs, mode='test')
+
+        # Only rank 0 performs validation and testing; every rank must still run
+        # test() so the distributed sampler and scheduler steps stay in sync.
+        best_nll_val, best_loss_val, best_rcloss_val, val_loss = test(args, loader=valid_dataloader, epoch=epoch, model_dp=model_dp, model_ema=model_ema,
+                                               optim=optim, scheduler=scheduler, device=device, best_nll=best_nll_val, best_loss=best_loss_val,
+                                               best_rcloss=best_rcloss_val,save_path=save_path, tot_epoch=args.n_epochs, mode='validation')
+        best_nll_test, best_loss_test, best_rcloss_test, test_loss = test(args, loader=test_dataloader, epoch=epoch, model_dp=model_dp, model_ema=model_ema,
+                                             optim=optim, scheduler=scheduler, device=device, best_nll=best_nll_test, best_loss=best_loss_test,
+                                             best_rcloss=best_rcloss_test,save_path=save_path, tot_epoch=args.n_epochs, mode='test')
     
     # Cleanup distributed training
     if distributed:

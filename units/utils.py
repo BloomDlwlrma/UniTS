@@ -37,6 +37,10 @@ class EMA():
 
     def update_model_average(self, ma_model, current_model):
         for current_params, ma_params in zip(current_model.parameters(), ma_model.parameters()):
+            # Frozen parameters (requires_grad=False) are skipped so their weights
+            # stay bit-exact instead of picking up fp32 EMA drift.
+            if not current_params.requires_grad:
+                continue
             old_weight, up_weight = ma_params.data, current_params.data
             ma_params.data = self.update_average(old_weight, up_weight)
 
@@ -228,14 +232,160 @@ def split_and_padding(coords, batch, size=3):
         mask[mol_id, :len(mol_coords)] = True
     return padded_coords, mask
 
-def get_optim(lr, model, optimizer_type="adamw"):
+ENCODER_NAMES = ("mol_encoder", "rct_cent_encoder")
+
+
+def _log_checkpoint_message(message):
+    # train.py calls load_checkpoint before setup_logger(), so logging.info may be
+    # filtered out by the default root logger level; print in that case.
+    if logging.getLogger().isEnabledFor(logging.INFO):
+        logging.info(message)
+    else:
+        print(message)
+
+
+def load_checkpoint(model, checkpoint_path, device):
+    """Load model weights from a training checkpoint leniently.
+
+    ``torch.load`` is called without ``weights_only`` (upstream style, matching
+    ``units/generate.py`` and ``traj_sampling.py``). Extracts ``ckpt['model']``
+    when present, otherwise treats the loaded object as the state dict itself.
+    Missing and unexpected parameter keys are logged explicitly.
+    """
+    checkpoint = torch.load(checkpoint_path, map_location=device)
+    if isinstance(checkpoint, dict) and "model" in checkpoint:
+        state_dict = checkpoint["model"]
+    else:
+        state_dict = checkpoint
+    missing_keys, unexpected_keys = model.load_state_dict(state_dict, strict=False)
+    _log_checkpoint_message(
+        f"[INFO] Loaded checkpoint '{checkpoint_path}' leniently (strict=False): "
+        f"missing_keys ({len(missing_keys)}): {missing_keys}; "
+        f"unexpected_keys ({len(unexpected_keys)}): {unexpected_keys}"
+    )
+    return missing_keys, unexpected_keys
+
+
+def get_encoder_parameters(model, trainable_only=True):
+    """Return the parameter tensors of the model's graph encoders."""
+    params = []
+    seen = set()
+    for encoder_name in ENCODER_NAMES:
+        encoder = getattr(model, encoder_name, None)
+        if encoder is None:
+            continue
+        for param in encoder.parameters():
+            if trainable_only and not param.requires_grad:
+                continue
+            if id(param) not in seen:
+                seen.add(id(param))
+                params.append(param)
+    return params
+
+
+def apply_encoder_freezing(args, model):
+    """Apply freeze_mol_encoder / freeze_rct_cent_encoder to the model.
+
+    Only the encoder parameters are touched; buffers and ``gamma.gamma`` are
+    never modified. Returns the list of encoder names that were frozen.
+    """
+    frozen_encoders = []
+    for encoder_name, freeze_flag in (
+        ("mol_encoder", args.freeze_mol_encoder),
+        ("rct_cent_encoder", args.freeze_rct_cent_encoder),
+    ):
+        if not freeze_flag:
+            continue
+        encoder = getattr(model, encoder_name)
+        for param in encoder.parameters():
+            param.requires_grad = False
+        frozen_encoders.append(encoder_name)
+    return frozen_encoders
+
+
+def release_frozen_encoders(args, model, optim, scheduler):
+    """Progressive unfreezing at ``args.unfreeze_epoch``.
+
+    Sets ``requires_grad=True`` only on encoder parameters that are currently
+    frozen (never on ``gamma.gamma`` or buffers), adds the newly unfrozen
+    parameters as a new optimizer param group with ``encoder_learning_rate``
+    (or ``learning_rate`` when it is null), appends ``rpllr_min_lr`` to the
+    scheduler's ``min_lrs`` and puts the released encoders back in ``train()``.
+    """
+    newly_unfrozen = []
+    released_encoders = {}
+    for encoder_name in ENCODER_NAMES:
+        encoder = getattr(model, encoder_name, None)
+        if encoder is None:
+            continue
+        encoder_params = []
+        for param in encoder.parameters():
+            if not param.requires_grad:
+                param.requires_grad = True
+                newly_unfrozen.append(param)
+                encoder_params.append(param)
+        if encoder_params:
+            released_encoders[encoder_name] = {
+                "tensors": len(encoder_params),
+                "parameters": sum(p.numel() for p in encoder_params),
+            }
+            encoder.train()
+
+    if not newly_unfrozen:
+        return released_encoders
+
+    learning_rate = float(
+        args.encoder_learning_rate
+        if args.encoder_learning_rate is not None
+        else args.learning_rate
+    )
+    optim.add_param_group({"params": newly_unfrozen, "lr": learning_rate})
+    if hasattr(scheduler, "min_lrs"):
+        scheduler.min_lrs.append(args.rpllr_min_lr)
+    # DDP only registers the parameters that required grad when it was
+    # constructed, so gradients of parameters unfrozen afterwards are not
+    # all-reduced by DDP. Tag them so train_epoch can all-reduce their grads.
+    for param in newly_unfrozen:
+        param.unfrozen_after_ddp = True
+
+    logging.info(
+        "[INFO] Unfreeze epoch reached: started training encoder(s) %s "
+        "(parameter counts: %s), learning rate: %s, optimizer param groups: %d",
+        list(released_encoders.keys()),
+        released_encoders,
+        learning_rate,
+        len(optim.param_groups),
+    )
+    return released_encoders
+
+
+def get_optim(lr, model, optimizer_type="adamw", encoder_learning_rate=None):
+    trainable_params = [p for p in model.parameters() if p.requires_grad]
+    if encoder_learning_rate is not None:
+        encoder_params = get_encoder_parameters(model, trainable_only=True)
+    else:
+        encoder_params = []
+
+    if encoder_params:
+        encoder_param_ids = {id(p) for p in encoder_params}
+        base_params = [p for p in trainable_params if id(p) not in encoder_param_ids]
+        if base_params:
+            param_groups = [
+                {"params": base_params, "lr": lr},
+                {"params": encoder_params, "lr": float(encoder_learning_rate)},
+            ]
+        else:
+            param_groups = [{"params": encoder_params, "lr": float(encoder_learning_rate)}]
+    else:
+        param_groups = [{"params": trainable_params, "lr": lr}]
+
     if optimizer_type.lower() == 'adamw':
         optim = torch.optim.AdamW(
-            model.parameters(),
+            param_groups,
             lr=lr, amsgrad=True,
             weight_decay=1e-12)
     elif optimizer_type.lower() == 'muon':
-        optim = Muon(model.parameters(),
+        optim = Muon(param_groups,
                      lr=lr,weight_decay=1e-12)
     else:
         raise NotImplementedError("Optimizer {} not implemented".format(optimizer_type))
