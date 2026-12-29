@@ -33,13 +33,19 @@ def main():
                         help='Number of deterministic test-set shards (round-robin, shard 0 has the remainder).')
     parser.add_argument('--shard_index', type=int, default=0,
                         help='Which shard (0-based) this process samples.')
+    parser.add_argument('--run_name', type=str, default=None,
+                        help='Fixed run directory name under --eval_root (default: timestamped name). '
+                             'A fixed name lets an interrupted sampling run resume the same truth_pred.npy.')
 
     start_time = time.time()
     eval_args = parser.parse_args()
 
     eval_root = eval_args.eval_root
     model_tag = eval_args.model_tag
-    eval_save_path = f"{eval_root}/traj-sample-repeat-{eval_args.repeat_time}-{model_tag}-{datetime.now().strftime('%Y-%m-%d-%H-%M-%S')}"
+    if eval_args.run_name:
+        eval_save_path = f"{eval_root}/{eval_args.run_name}"
+    else:
+        eval_save_path = f"{eval_root}/traj-sample-repeat-{eval_args.repeat_time}-{model_tag}-{datetime.now().strftime('%Y-%m-%d-%H-%M-%S')}"
     os.makedirs(eval_save_path, exist_ok=True)
     setup_logger(eval_save_path)
     args_path = eval_args.args_file or f"{eval_args.model_root}/{model_tag}/args.npy"
@@ -99,7 +105,15 @@ def main():
             raise ValueError(f"--shard_index must be in [0, {eval_args.num_shards}), got {eval_args.shard_index}")
         test_dataset_indices = list(range(eval_args.shard_index, test_dataset_size, eval_args.num_shards))
         test_dataset = test_dataset[test_dataset_indices]
-        eval_save_path = f"{eval_save_path}-shard{eval_args.shard_index:03d}of{eval_args.num_shards:03d}"
+        shard_suffix = f"-shard{eval_args.shard_index:03d}of{eval_args.num_shards:03d}"
+        if eval_args.run_name:
+            # A fixed run_name defines the final directory: when the caller already
+            # put the shard suffix in it, do not append it a second time.
+            if not eval_args.run_name.endswith(shard_suffix):
+                eval_save_path = f"{eval_save_path}{shard_suffix}"
+        else:
+            eval_save_path = f"{eval_save_path}{shard_suffix}"
+        os.makedirs(eval_save_path, exist_ok=True)
         logging.info(f"[INFO] Shard {eval_args.shard_index}/{eval_args.num_shards}: "
                      f"{len(test_dataset)} of {test_dataset_size} test records")
     results_path = f"{eval_save_path}/truth_pred.npy" if not eval_args.save_traj else f"{eval_save_path}/truth_pred_traj.npy"
