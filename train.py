@@ -5,7 +5,7 @@ from torch.utils.data.distributed import DistributedSampler
 from units.data import MultiDataset,get_idx_split,get_fnidx_split,MultiDatasetV2,MultiDataset1x
 from copy import deepcopy
 from torch_geometric.data import DataLoader
-from units.utils import get_optim,Queue,EMA,setup_logger,str_to_bool,Args,load_checkpoint,apply_encoder_freezing,release_frozen_encoders
+from units.utils import get_optim,Queue,EMA,setup_logger,str_to_bool,Args,load_checkpoint,apply_encoder_freezing,release_frozen_encoders,load_resume_checkpoint
 from units.finetune_config import apply_finetune_defaults,validate_finetune_config
 from units.en_diffusion import EnVariationalDiffusion
 from units.egnn.model import EGNN_dynamics_DiffMM
@@ -55,10 +55,47 @@ def build_dataset(args, name_regrex):
         raise ValueError(f"Unsupported dataset_type: {args.dataset_type}")
 
 
+def _rng_states():
+    """Capture RNG state for resumable checkpoints (rank 0 only)."""
+    state = {
+        'torch_rng': torch.get_rng_state(),
+        'numpy_rng': np.random.get_state(),
+    }
+    if torch.cuda.is_available():
+        state['cuda_rng'] = torch.cuda.get_rng_state_all()
+    return state
+
+
+def _save_last_checkpoint(save_path, actual_model, actual_model_ema, optim, scheduler, epoch,
+                           best_loss, best_rcloss, best_nll, gradnorm_queue, args,
+                           encoders_released=False):
+    """Write ``last_full_model.pth`` so training can resume from the next epoch."""
+    state_dict = {
+        'model': actual_model.state_dict(),
+        'model_ema': actual_model_ema.state_dict(),
+        'optim': optim.state_dict(),
+        'scheduler': scheduler.state_dict(),
+        'epoch': epoch,
+        'best_loss': best_loss,
+        'best_rcloss': best_rcloss,
+        'best_nll': best_nll,
+        'gradnorm_queue': list(gradnorm_queue.items),
+        'rng_state': _rng_states(),
+        'encoders_released': bool(encoders_released),
+        'config': {key: value for key, value in args.__dict__.items() if not key.startswith('_')},
+    }
+    temporary_path = f'{save_path}/last_full_model.pth.tmp'
+    final_path = f'{save_path}/last_full_model.pth'
+    torch.save(state_dict, temporary_path)
+    os.replace(temporary_path, final_path)
+
+
 def main():
 
     parser = argparse.ArgumentParser()
     parser.add_argument('--config_file', type=str, default='config.json')
+    parser.add_argument('--resume_from', type=str, default=None,
+                        help='Run directory containing last_full_model.pth to resume training from.')
 
     args_ = parser.parse_args()
     config_file = args_.config_file
@@ -73,6 +110,11 @@ def main():
     args = Args(**args)
     apply_finetune_defaults(args)
     validate_finetune_config(args)
+    if args_.resume_from is not None:
+        args.resume_from = args_.resume_from
+    else:
+        args.resume_from = getattr(args, 'resume_from', None)
+    startup_args = args
 
     if args.dynamic_type == 'egnn' and args.time_embed_dim != 1:
         raise ValueError("When use 'egnn', time_embed_dim should be 1")
@@ -279,7 +321,7 @@ def main():
 
     # Startup order: build model -> load checkpoint (if set) -> freeze encoders
     # -> optimizer + scheduler -> DDP -> EMA deepcopy.
-    if args.init_checkpoint is not None:
+    if args.init_checkpoint is not None and args_.resume_from is None:
         load_checkpoint(model, args.init_checkpoint, device)
 
     apply_encoder_freezing(args, model)
@@ -353,10 +395,30 @@ def main():
     best_rcloss_test = 1e8
 
 
-    save_path = f"{args.save_path}/{args.tag}-{datetime.now().strftime('%Y-%m-%d-%H-%M-%S')}"
+    # Resume from a previous run's last_full_model.pth (retained per #18 A1).
+    # When resuming, the saved model / EMA / optimizer / scheduler / RNG state
+    # and best-so-far metrics supersede init_checkpoint and fresh EMA copying.
+    # The resumed run continues in the same save_path so best_full_model.pth and
+    # last_full_model.pth stay together.
+    start_epoch = 0
+    encoders_released = False
+    if args.resume_from is not None:
+        start_epoch, best_loss, best_rcloss, best_nll = load_resume_checkpoint(
+            args.resume_from, model, model_ema, optim, scheduler, gradnorm_queue, args=args)
+        encoders_released = bool(startup_args.unfreeze_epoch is not None
+                                 and start_epoch > startup_args.unfreeze_epoch)
+        if rank == 0:
+            print(f"[INFO] Resuming from {args.resume_from}/last_full_model.pth at epoch {start_epoch} "
+                  f"(best_loss={best_loss:.4f}, best_rcloss={best_rcloss:.4f}, best_nll={best_nll:.4f})")
+
+    if args.resume_from is not None:
+        save_path = args.resume_from
+    else:
+        save_path = f"{args.save_path}/{args.tag}-{datetime.now().strftime('%Y-%m-%d-%H-%M-%S')}"
     if rank == 0:
         os.makedirs(save_path, exist_ok=True)
         setup_logger(save_path)
+        logging.info(f"[INFO] Save path: {save_path}")
         
         if args.dynamic_type == 'hiegnn':
             logging.info(f"[WARNING] dynamic_type is HiEGNN. lmax_attr, lmax_h, add_angle_info are ignored")
@@ -376,15 +438,17 @@ def main():
     if distributed:
         dist.barrier()
 
-    for epoch in range(0, args.n_epochs):
+    for epoch in range(start_epoch, args.n_epochs):
         # Set epoch for distributed sampler
         if distributed:
             train_dataloader.sampler.set_epoch(epoch)
 
         # Progressive unfreezing: epoch k (= args.unfreeze_epoch) starts training
-        # the encoders frozen from the start.
-        if args.unfreeze_epoch is not None and epoch == args.unfreeze_epoch:
+        # the encoders frozen from the start. On resume past k the encoders are
+        # released at the first resumed epoch.
+        if args.unfreeze_epoch is not None and epoch >= args.unfreeze_epoch and not encoders_released:
             release_frozen_encoders(args, model, optim, scheduler)
+            encoders_released = True
 
         best_nll,best_loss = train_epoch(args=args, loader=train_dataloader, epoch=epoch, model=model, model_dp=model_dp,
                     model_ema=model_ema, ema=ema, optim=optim, scheduler=scheduler, gradnorm_queue=gradnorm_queue,device=device,best_nll=best_nll,
@@ -398,6 +462,14 @@ def main():
         best_nll_test, best_loss_test, best_rcloss_test, test_loss = test(args, loader=test_dataloader, epoch=epoch, model_dp=model_dp, model_ema=model_ema,
                                              optim=optim, scheduler=scheduler, device=device, best_nll=best_nll_test, best_loss=best_loss_test,
                                              best_rcloss=best_rcloss_test,save_path=save_path, tot_epoch=args.n_epochs, mode='test')
+
+        # Resumable checkpoint: overwritten every epoch after validation so a
+        # preempted run continues from the next epoch (#18 A1).
+        if rank == 0:
+            _save_last_checkpoint(save_path, model, model_ema, optim, scheduler, epoch,
+                                  best_loss_val, best_rcloss_val, best_nll_val,
+                                  gradnorm_queue, args, encoders_released=encoders_released)
+            logging.info(f"[INFO] Saved last_full_model.pth at epoch {epoch} to {save_path}")
     
     # Cleanup distributed training
     if distributed:

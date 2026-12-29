@@ -244,6 +244,44 @@ def _log_checkpoint_message(message):
         print(message)
 
 
+def load_resume_checkpoint(save_path, model, model_ema, optim, scheduler, gradnorm_queue, args=None):
+    """Load ``last_full_model.pth`` from a previous run directory (resumable, #18 A1).
+
+    Restores the raw model and EMA weights, optimizer, scheduler, grad-norm queue,
+    RNG state and best-so-far validation losses. When the checkpoint recorded that
+    progressive-unfrozen encoders had been released, ``release_frozen_encoders`` is
+    called before loading the optimizer state so the extra param group matches.
+    Returns ``(start_epoch, best_loss, best_rcloss, best_nll)`` where
+    ``start_epoch`` is the next epoch to run (saved epoch + 1).
+    """
+    checkpoint_path = f"{save_path}/last_full_model.pth"
+    checkpoint = torch.load(checkpoint_path, map_location="cpu")
+    model.load_state_dict(checkpoint["model"])
+    model_ema.load_state_dict(checkpoint.get("model_ema", checkpoint["model"]))
+    if checkpoint.get("encoders_released", False) and args is not None and args.unfreeze_epoch is not None:
+        release_frozen_encoders(args, model, optim, scheduler)
+    optim.load_state_dict(checkpoint["optim"])
+    scheduler.load_state_dict(checkpoint["scheduler"])
+    if "gradnorm_queue" in checkpoint:
+        gradnorm_queue.items = list(checkpoint["gradnorm_queue"])
+    rng_state = checkpoint.get("rng_state", {})
+    if "torch_rng" in rng_state:
+        torch.set_rng_state(rng_state["torch_rng"])
+    if "numpy_rng" in rng_state:
+        np.random.set_state(rng_state["numpy_rng"])
+    if "cuda_rng" in rng_state and torch.cuda.is_available():
+        torch.cuda.set_rng_state_all(rng_state["cuda_rng"])
+    next_epoch = int(checkpoint["epoch"]) + 1
+    best_loss = checkpoint.get("best_loss", 1e8)
+    best_rcloss = checkpoint.get("best_rcloss", 1e8)
+    best_nll = checkpoint.get("best_nll", 1e8)
+    _log_checkpoint_message(
+        f"[INFO] Resumed from '{checkpoint_path}': next_epoch={next_epoch}, "
+        f"best_loss={best_loss:.4f}, best_rcloss={best_rcloss:.4f}, best_nll={best_nll:.4f}"
+    )
+    return next_epoch, best_loss, best_rcloss, best_nll
+
+
 def load_checkpoint(model, checkpoint_path, device):
     """Load model weights from a training checkpoint leniently.
 
