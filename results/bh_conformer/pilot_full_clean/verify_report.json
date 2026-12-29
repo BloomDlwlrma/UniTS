@@ -1,0 +1,295 @@
+{
+  "schema": "bh_conformer.pilot_full_clean.verify.v1",
+  "source_parquet": {
+    "path": "dataset/bh_conformer/pilot_full_clean/units_records.parquet",
+    "sha256": "a97122658f7c4c63c7ee8c31d25e935a3eddbd2289db7d343bdf7a53c310f9ce"
+  },
+  "versions": {
+    "python": "3.11.18",
+    "torch": "2.4.0+cu124",
+    "torch_geometric": "2.7.0",
+    "rdkit": "2025.03.5",
+    "pyarrow": "17.0.0",
+    "numpy": "1.26.4"
+  },
+  "timings_s": {
+    "conversion_build": 12.403950341977179,
+    "multidataset_v2_readback_first_call_s": 2.24090544693172,
+    "multidataset_v2_warm_reload_s": 0.3949090540409088,
+    "verify_total_s": 7.168359637726098,
+    "total_s": 19.572316820267588
+  },
+  "build_summary": {
+    "n_rows": 4117,
+    "split_counts": {
+      "train": 3092,
+      "val": 553,
+      "test": 472
+    },
+    "k7_records": 1121,
+    "k7_angle_dropped": 11210,
+    "outputs": {
+      "train": {
+        "path": "results/bh_conformer/pilot_full_clean/bh_train_0.npy",
+        "file": "bh_train_0.npy",
+        "sha256": "b067c11be7c053140948b751a50a33000101bd4fc5f9283b4e630dae79b6e6d5",
+        "bytes": 86443790,
+        "n_records": 3092
+      },
+      "val": {
+        "path": "results/bh_conformer/pilot_full_clean/bh_val_0.npy",
+        "file": "bh_val_0.npy",
+        "sha256": "7ac9046ca7c83982b45208b785916f550d9ffdf934b4eca9a4c92036e75458b2",
+        "bytes": 16166090,
+        "n_records": 553
+      },
+      "test": {
+        "path": "results/bh_conformer/pilot_full_clean/bh_test_0.npy",
+        "file": "bh_test_0.npy",
+        "sha256": "d85b1dc5e88de3f51093ac403fd28ffc1cba1388b3cbaf995bac488b1bce0345",
+        "bytes": 12914219,
+        "n_records": 472
+      }
+    }
+  },
+  "npy_checks": {
+    "splits": {
+      "train": {
+        "n_records": 3092,
+        "n_atoms_total": 341308,
+        "n_edges_total": 719746,
+        "n_with_dative": 2978,
+        "n_template_L": 114,
+        "x_feat_dims": [
+          [
+            67,
+            10
+          ]
+        ],
+        "edge_attr_dims": [
+          [
+            138,
+            5
+          ]
+        ]
+      },
+      "val": {
+        "n_records": 553,
+        "n_atoms_total": 63879,
+        "n_edges_total": 135490,
+        "n_with_dative": 536,
+        "n_template_L": 17,
+        "x_feat_dims": [
+          [
+            55,
+            10
+          ]
+        ],
+        "edge_attr_dims": [
+          [
+            116,
+            5
+          ]
+        ]
+      },
+      "test": {
+        "n_records": 472,
+        "n_atoms_total": 50971,
+        "n_edges_total": 107278,
+        "n_with_dative": 461,
+        "n_template_L": 11,
+        "x_feat_dims": [
+          [
+            65,
+            10
+          ]
+        ],
+        "edge_attr_dims": [
+          [
+            134,
+            5
+          ]
+        ]
+      }
+    },
+    "checks": {
+      "expected_split_counts": {
+        "train": 3092,
+        "val": 553,
+        "test": 472
+      },
+      "total_records": 4117,
+      "total_atoms": 456158,
+      "total_edges_directed": 962514,
+      "n_records_with_dative": 3975,
+      "n_records_template_L": 142,
+      "n_records_nonfinite_coords": 0,
+      "n_builder_records_compared": 4117
+    },
+    "all_passed": true
+  },
+  "all_passed": true,
+  "multidataset_v2_readback": {
+    "train": {
+      "n": 3092,
+      "x_dim": 11,
+      "edge_attr_dim": 5,
+      "first_x_shape": [
+        67,
+        11
+      ],
+      "last_x_shape": [
+        166,
+        11
+      ],
+      "has_reactive_atoms": true,
+      "reactive_atoms_shape": [
+        1,
+        20
+      ],
+      "rc_bond_indices_shape": [
+        1,
+        25,
+        2
+      ],
+      "rc_angle_indices_shape": [
+        1,
+        25,
+        3
+      ],
+      "frame_batch_shape": [
+        67
+      ],
+      "sub_atom_num": 1,
+      "n_records_checked": 3092,
+      "rc_bond_filled_total": 34247,
+      "rc_angle_filled_total": 36355
+    },
+    "val": {
+      "n": 553,
+      "x_dim": 11,
+      "edge_attr_dim": 5,
+      "first_x_shape": [
+        55,
+        11
+      ],
+      "last_x_shape": [
+        156,
+        11
+      ],
+      "has_reactive_atoms": true,
+      "reactive_atoms_shape": [
+        1,
+        20
+      ],
+      "rc_bond_indices_shape": [
+        1,
+        25,
+        2
+      ],
+      "rc_angle_indices_shape": [
+        1,
+        25,
+        3
+      ],
+      "frame_batch_shape": [
+        55
+      ],
+      "sub_atom_num": 1,
+      "n_records_checked": 553,
+      "rc_bond_filled_total": 6448,
+      "rc_angle_filled_total": 6952
+    },
+    "test": {
+      "n": 472,
+      "x_dim": 11,
+      "edge_attr_dim": 5,
+      "first_x_shape": [
+        65,
+        11
+      ],
+      "last_x_shape": [
+        143,
+        11
+      ],
+      "has_reactive_atoms": true,
+      "reactive_atoms_shape": [
+        1,
+        20
+      ],
+      "rc_bond_indices_shape": [
+        1,
+        25,
+        2
+      ],
+      "rc_angle_indices_shape": [
+        1,
+        25,
+        3
+      ],
+      "frame_batch_shape": [
+        65
+      ],
+      "sub_atom_num": 1,
+      "n_records_checked": 472,
+      "rc_bond_filled_total": 5138,
+      "rc_angle_filled_total": 5421
+    }
+  },
+  "multidataset_v2_readback_warm": {
+    "train": {
+      "n": 3092,
+      "x_dim": 11,
+      "edge_attr_dim": 5
+    },
+    "val": {
+      "n": 553,
+      "x_dim": 11,
+      "edge_attr_dim": 5
+    },
+    "test": {
+      "n": 472,
+      "x_dim": 11,
+      "edge_attr_dim": 5
+    }
+  },
+  "processed_pt_pre_existing": false,
+  "peak_rss_mb": 1534.33984375,
+  "generated_disk_bytes": {
+    "files": {
+      "bh_test_0.npy": {
+        "bytes": 12914219,
+        "sha256": "d85b1dc5e88de3f51093ac403fd28ffc1cba1388b3cbaf995bac488b1bce0345"
+      },
+      "bh_train_0.npy": {
+        "bytes": 86443790,
+        "sha256": "b067c11be7c053140948b751a50a33000101bd4fc5f9283b4e630dae79b6e6d5"
+      },
+      "bh_val_0.npy": {
+        "bytes": 16166090,
+        "sha256": "7ac9046ca7c83982b45208b785916f550d9ffdf934b4eca9a4c92036e75458b2"
+      },
+      "processed/bh_test_0_multi.pt": {
+        "bytes": 12515610,
+        "sha256": "deab75fdc52a2494503690235e04d9530d0c7aa09c72deb68afdc31721919e5f"
+      },
+      "processed/bh_train_0_multi.pt": {
+        "bytes": 83762290,
+        "sha256": "ee21f621acad851b8631b33737ded1c44f0789045c74cf11950f330a77fea07d"
+      },
+      "processed/bh_val_0_multi.pt": {
+        "bytes": 15693634,
+        "sha256": "444c1a94a40cd34f93f0232f20c338d2320a09509579afc1b27141ede35397bb"
+      },
+      "processed/pre_filter.pt": {
+        "bytes": 864,
+        "sha256": "bed90159f346b7ee0fa80e1d287e0ebe46264111c1e928ef341d926aae6a075c"
+      },
+      "processed/pre_transform.pt": {
+        "bytes": 864,
+        "sha256": "bed90159f346b7ee0fa80e1d287e0ebe46264111c1e928ef341d926aae6a075c"
+      }
+    },
+    "total_bytes": 227497361
+  }
+}

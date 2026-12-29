@@ -23,3 +23,5 @@ tmp_*.xyz
 *.egg-info
 *.pyc
 *.pt
+results/bh_conformer/**/*.npy
+results/bh_conformer/pilot_full_clean/processed/

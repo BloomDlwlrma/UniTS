@@ -1,0 +1,1044 @@
+{"conformer_id": "g00018_f0000", "graph_id": 18, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00028_f0000", "graph_id": 28, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00035_f0000", "graph_id": 35, "ts_class": "L", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g00036_f0000", "graph_id": 36, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00041_f0000", "graph_id": 41, "ts_class": "L", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g00050_f0000", "graph_id": 50, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00052_f0000", "graph_id": 52, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00056_f0000", "graph_id": 56, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00063_f0000", "graph_id": 63, "ts_class": "L", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g00068_f0000", "graph_id": 68, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00070_f0000", "graph_id": 70, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00108_f0000", "graph_id": 108, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00110_f0000", "graph_id": 110, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00114_f0000", "graph_id": 114, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00126_f0000", "graph_id": 126, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00136_f0000", "graph_id": 136, "ts_class": "LPd", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g00146_f0000", "graph_id": 146, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00158_f0000", "graph_id": 158, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00180_f0000", "graph_id": 180, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00192_f0000", "graph_id": 192, "ts_class": "LPd", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g00200_f0000", "graph_id": 200, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00220_f0000", "graph_id": 220, "ts_class": "LPd", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g00224_f0000", "graph_id": 224, "ts_class": "LPd", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g00226_f0000", "graph_id": 226, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00240_f0000", "graph_id": 240, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00242_f0000", "graph_id": 242, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00244_f0000", "graph_id": 244, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00248_f0000", "graph_id": 248, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00252_f0000", "graph_id": 252, "ts_class": "LPd", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g00280_f0000", "graph_id": 280, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00300_f0000", "graph_id": 300, "ts_class": "LPd", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00312_f0000", "graph_id": 312, "ts_class": "LPd", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g00546_f0000", "graph_id": 546, "ts_class": "OA", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g00548_f0000", "graph_id": 548, "ts_class": "amido", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g00593_f0000", "graph_id": 593, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g00839_f0000", "graph_id": 839, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g00840_f0000", "graph_id": 840, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g00841_f0000", "graph_id": 841, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g01267_f0000", "graph_id": 1267, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g01274_f0000", "graph_id": 1274, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g01275_f0000", "graph_id": 1275, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g02153_f0000", "graph_id": 2153, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g02154_f0000", "graph_id": 2154, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other", "minimum_audit_failed"]}
+{"conformer_id": "g02155_f0000", "graph_id": 2155, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g02431_f0000", "graph_id": 2431, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g03833_f0000", "graph_id": 3833, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g03834_f0000", "graph_id": 3834, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g04272_f0000", "graph_id": 4272, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g04691_f0000", "graph_id": 4691, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g04692_f0000", "graph_id": 4692, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g04695_f0000", "graph_id": 4695, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_pd", "minimum_audit_failed"]}
+{"conformer_id": "g05246_f0000", "graph_id": 5246, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g07199_f0000", "graph_id": 7199, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g07857_f0000", "graph_id": 7857, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g08134_f0000", "graph_id": 8134, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g08747_f0000", "graph_id": 8747, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g09027_f0000", "graph_id": 9027, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g09268_f0000", "graph_id": 9268, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g09360_f0000", "graph_id": 9360, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g10203_f0000", "graph_id": 10203, "ts_class": "OA", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g10204_f0000", "graph_id": 10204, "ts_class": "amine_adduct", "split": "test", "reasons": ["extra_pd", "minimum_audit_failed"]}
+{"conformer_id": "g10205_f0000", "graph_id": 10205, "ts_class": "amido", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g10991_f0000", "graph_id": 10991, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g11295_f0000", "graph_id": 11295, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g11386_f0000", "graph_id": 11386, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g11720_f0000", "graph_id": 11720, "ts_class": "OA", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g12564_f0000", "graph_id": 12564, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g13036_f0000", "graph_id": 13036, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g13205_f0000", "graph_id": 13205, "ts_class": "amido", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g14776_f0000", "graph_id": 14776, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g16369_f0000", "graph_id": 16369, "ts_class": "OA", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g16582_f0000", "graph_id": 16582, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g16979_f0000", "graph_id": 16979, "ts_class": "amido", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g17189_f0000", "graph_id": 17189, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g17348_f0000", "graph_id": 17348, "ts_class": "amido", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g17474_f0000", "graph_id": 17474, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g17736_f0000", "graph_id": 17736, "ts_class": "OA", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g17737_f0000", "graph_id": 17737, "ts_class": "amine_adduct", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g20987_f0000", "graph_id": 20987, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g21300_f0000", "graph_id": 21300, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g21302_f0000", "graph_id": 21302, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g22937_f0000", "graph_id": 22937, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g22959_f0000", "graph_id": 22959, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g22961_f0000", "graph_id": 22961, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g22964_f0000", "graph_id": 22964, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g24263_f0000", "graph_id": 24263, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_pd", "minimum_audit_failed"]}
+{"conformer_id": "g24363_f0000", "graph_id": 24363, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g24559_f0000", "graph_id": 24559, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g24560_f0000", "graph_id": 24560, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g24633_f0000", "graph_id": 24633, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g24635_f0000", "graph_id": 24635, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g24640_f0000", "graph_id": 24640, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g25166_f0000", "graph_id": 25166, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g25279_f0000", "graph_id": 25279, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g26143_f0000", "graph_id": 26143, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g26402_f0000", "graph_id": 26402, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g26404_f0000", "graph_id": 26404, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g26420_f0000", "graph_id": 26420, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g27296_f0000", "graph_id": 27296, "ts_class": "OA", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g27816_f0000", "graph_id": 27816, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g27826_f0000", "graph_id": 27826, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g28032_f0000", "graph_id": 28032, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g28877_f0000", "graph_id": 28877, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g28968_f0000", "graph_id": 28968, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g28973_f0000", "graph_id": 28973, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g29112_f0000", "graph_id": 29112, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g29292_f0000", "graph_id": 29292, "ts_class": "amine_adduct", "split": "test", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g29458_f0000", "graph_id": 29458, "ts_class": "amido", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g29513_f0000", "graph_id": 29513, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g29514_f0000", "graph_id": 29514, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g29515_f0000", "graph_id": 29515, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g29571_f0000", "graph_id": 29571, "ts_class": "OA", "split": "val", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g29793_f0000", "graph_id": 29793, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g30564_f0000", "graph_id": 30564, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g30567_f0000", "graph_id": 30567, "ts_class": "OA", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g30569_f0000", "graph_id": 30569, "ts_class": "amido", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g31125_f0000", "graph_id": 31125, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g31144_f0000", "graph_id": 31144, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g32518_f0000", "graph_id": 32518, "ts_class": "amine_adduct", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g32519_f0000", "graph_id": 32519, "ts_class": "amido", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g34706_f0000", "graph_id": 34706, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g34730_f0000", "graph_id": 34730, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g34736_f0000", "graph_id": 34736, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g34738_f0000", "graph_id": 34738, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g34929_f0000", "graph_id": 34929, "ts_class": "OA", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g34931_f0000", "graph_id": 34931, "ts_class": "amido", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g35069_f0000", "graph_id": 35069, "ts_class": "amido", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g35079_f0000", "graph_id": 35079, "ts_class": "OA", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g35333_f0000", "graph_id": 35333, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g35334_f0000", "graph_id": 35334, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_pd", "minimum_audit_failed"]}
+{"conformer_id": "g35335_f0000", "graph_id": 35335, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g36814_f0000", "graph_id": 36814, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g36815_f0000", "graph_id": 36815, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g36816_f0000", "graph_id": 36816, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g37398_f0000", "graph_id": 37398, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g37400_f0000", "graph_id": 37400, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g38735_f0000", "graph_id": 38735, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g38737_f0000", "graph_id": 38737, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g39362_f0000", "graph_id": 39362, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g39451_f0000", "graph_id": 39451, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g39553_f0000", "graph_id": 39553, "ts_class": "OA", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g39702_f0000", "graph_id": 39702, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g39704_f0000", "graph_id": 39704, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g39707_f0000", "graph_id": 39707, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g39770_f0000", "graph_id": 39770, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g39771_f0000", "graph_id": 39771, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g39789_f0000", "graph_id": 39789, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g39800_f0000", "graph_id": 39800, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g39834_f0000", "graph_id": 39834, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g39864_f0000", "graph_id": 39864, "ts_class": "OA", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g40010_f0000", "graph_id": 40010, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g40382_f0000", "graph_id": 40382, "ts_class": "OA", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g40511_f0000", "graph_id": 40511, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g41457_f0000", "graph_id": 41457, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g41462_f0000", "graph_id": 41462, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g41563_f0000", "graph_id": 41563, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g41667_f0000", "graph_id": 41667, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g41817_f0000", "graph_id": 41817, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g42036_f0000", "graph_id": 42036, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g42037_f0000", "graph_id": 42037, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g43048_f0000", "graph_id": 43048, "ts_class": "OA", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g43049_f0000", "graph_id": 43049, "ts_class": "amine_adduct", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g43054_f0000", "graph_id": 43054, "ts_class": "OA", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g43763_f0000", "graph_id": 43763, "ts_class": "amine_adduct", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g43764_f0000", "graph_id": 43764, "ts_class": "amido", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g43970_f0000", "graph_id": 43970, "ts_class": "amido", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g44906_f0000", "graph_id": 44906, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g45871_f0000", "graph_id": 45871, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g45934_f0000", "graph_id": 45934, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g46554_f0000", "graph_id": 46554, "ts_class": "amine_adduct", "split": "test", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g46909_f0000", "graph_id": 46909, "ts_class": "OA", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g46910_f0000", "graph_id": 46910, "ts_class": "amine_adduct", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g46911_f0000", "graph_id": 46911, "ts_class": "amido", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g46916_f0000", "graph_id": 46916, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g47750_f0000", "graph_id": 47750, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g47760_f0000", "graph_id": 47760, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g47811_f0000", "graph_id": 47811, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g48030_f0000", "graph_id": 48030, "ts_class": "amine_adduct", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g48031_f0000", "graph_id": 48031, "ts_class": "amido", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g48041_f0000", "graph_id": 48041, "ts_class": "amine_adduct", "split": "val", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g49514_f0000", "graph_id": 49514, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g49518_f0000", "graph_id": 49518, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g50117_f0000", "graph_id": 50117, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g50118_f0000", "graph_id": 50118, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g50119_f0000", "graph_id": 50119, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g51265_f0000", "graph_id": 51265, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g51423_f0000", "graph_id": 51423, "ts_class": "OA", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g51973_f0000", "graph_id": 51973, "ts_class": "OA", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g51977_f0000", "graph_id": 51977, "ts_class": "amido", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g52426_f0000", "graph_id": 52426, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g52553_f0000", "graph_id": 52553, "ts_class": "amine_adduct", "split": "test", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g52612_f0000", "graph_id": 52612, "ts_class": "OA", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g52614_f0000", "graph_id": 52614, "ts_class": "amido", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g52711_f0000", "graph_id": 52711, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g52763_f0000", "graph_id": 52763, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g52807_f0000", "graph_id": 52807, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g52808_f0000", "graph_id": 52808, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g52864_f0000", "graph_id": 52864, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g52977_f0000", "graph_id": 52977, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g53208_f0000", "graph_id": 53208, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g53438_f0000", "graph_id": 53438, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g53761_f0000", "graph_id": 53761, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g53764_f0000", "graph_id": 53764, "ts_class": "OA", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g53829_f0000", "graph_id": 53829, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g53872_f0000", "graph_id": 53872, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g53944_f0000", "graph_id": 53944, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54080_f0000", "graph_id": 54080, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54113_f0000", "graph_id": 54113, "ts_class": "OA", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g54119_f0000", "graph_id": 54119, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54134_f0000", "graph_id": 54134, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54136_f0000", "graph_id": 54136, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54203_f0000", "graph_id": 54203, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54257_f0000", "graph_id": 54257, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54259_f0000", "graph_id": 54259, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54288_f0000", "graph_id": 54288, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54292_f0000", "graph_id": 54292, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g54293_f0000", "graph_id": 54293, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54302_f0000", "graph_id": 54302, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54312_f0000", "graph_id": 54312, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54344_f0000", "graph_id": 54344, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54347_f0000", "graph_id": 54347, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54442_f0000", "graph_id": 54442, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54476_f0000", "graph_id": 54476, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54477_f0000", "graph_id": 54477, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54478_f0000", "graph_id": 54478, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54488_f0000", "graph_id": 54488, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54489_f0000", "graph_id": 54489, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54490_f0000", "graph_id": 54490, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54494_f0000", "graph_id": 54494, "ts_class": "OA", "split": "test", "reasons": ["extra_other"]}
+{"conformer_id": "g54495_f0000", "graph_id": 54495, "ts_class": "amine_adduct", "split": "test", "reasons": ["extra_other"]}
+{"conformer_id": "g54496_f0000", "graph_id": 54496, "ts_class": "amido", "split": "test", "reasons": ["extra_other"]}
+{"conformer_id": "g54500_f0000", "graph_id": 54500, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54501_f0000", "graph_id": 54501, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54502_f0000", "graph_id": 54502, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54589_f0000", "graph_id": 54589, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54592_f0000", "graph_id": 54592, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54595_f0000", "graph_id": 54595, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54622_f0000", "graph_id": 54622, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54638_f0000", "graph_id": 54638, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g54645_f0000", "graph_id": 54645, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54655_f0000", "graph_id": 54655, "ts_class": "amido", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g54659_f0000", "graph_id": 54659, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54665_f0000", "graph_id": 54665, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54671_f0000", "graph_id": 54671, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54683_f0000", "graph_id": 54683, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54701_f0000", "graph_id": 54701, "ts_class": "amido", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g55011_f0000", "graph_id": 55011, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g55290_f0000", "graph_id": 55290, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g55451_f0000", "graph_id": 55451, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g55634_f0000", "graph_id": 55634, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g55783_f0000", "graph_id": 55783, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g55920_f0000", "graph_id": 55920, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g55921_f0000", "graph_id": 55921, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g56710_f0000", "graph_id": 56710, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g56711_f0000", "graph_id": 56711, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g56712_f0000", "graph_id": 56712, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g57591_f0000", "graph_id": 57591, "ts_class": "amido", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g57678_f0000", "graph_id": 57678, "ts_class": "OA", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g57760_f0000", "graph_id": 57760, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g57761_f0000", "graph_id": 57761, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g57766_f0000", "graph_id": 57766, "ts_class": "OA", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g58108_f0000", "graph_id": 58108, "ts_class": "OA", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g58348_f0000", "graph_id": 58348, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g58598_f0000", "graph_id": 58598, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g62624_f0000", "graph_id": 62624, "ts_class": "OA", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g63201_f0000", "graph_id": 63201, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g63205_f0000", "graph_id": 63205, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63211_f0000", "graph_id": 63211, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63249_f0000", "graph_id": 63249, "ts_class": "OA", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g63251_f0000", "graph_id": 63251, "ts_class": "amido", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g63265_f0000", "graph_id": 63265, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g63271_f0000", "graph_id": 63271, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g63272_f0000", "graph_id": 63272, "ts_class": "amido", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g63283_f0000", "graph_id": 63283, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63334_f0000", "graph_id": 63334, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g63335_f0000", "graph_id": 63335, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g63336_f0000", "graph_id": 63336, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g63419_f0000", "graph_id": 63419, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g63420_f0000", "graph_id": 63420, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63597_f0000", "graph_id": 63597, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63704_f0000", "graph_id": 63704, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g63745_f0000", "graph_id": 63745, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g63800_f0000", "graph_id": 63800, "ts_class": "amido", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g63858_f0000", "graph_id": 63858, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g63864_f0000", "graph_id": 63864, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63883_f0000", "graph_id": 63883, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63886_f0000", "graph_id": 63886, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63946_f0000", "graph_id": 63946, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g64002_f0000", "graph_id": 64002, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g64009_f0000", "graph_id": 64009, "ts_class": "amido", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g64031_f0000", "graph_id": 64031, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g64032_f0000", "graph_id": 64032, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g64034_f0000", "graph_id": 64034, "ts_class": "amido", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g64207_f0000", "graph_id": 64207, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g64303_f0000", "graph_id": 64303, "ts_class": "amine_adduct", "split": "val", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g64377_f0000", "graph_id": 64377, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g64444_f0000", "graph_id": 64444, "ts_class": "amido", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g64772_f0000", "graph_id": 64772, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g65021_f0000", "graph_id": 65021, "ts_class": "amine_adduct", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g65022_f0000", "graph_id": 65022, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g65081_f0000", "graph_id": 65081, "ts_class": "OA", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g65083_f0000", "graph_id": 65083, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g65117_f0000", "graph_id": 65117, "ts_class": "amido", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g65318_f0000", "graph_id": 65318, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g65337_f0000", "graph_id": 65337, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g65339_f0000", "graph_id": 65339, "ts_class": "amido", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g65631_f0000", "graph_id": 65631, "ts_class": "amido", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g65725_f0000", "graph_id": 65725, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g65800_f0000", "graph_id": 65800, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g65802_f0000", "graph_id": 65802, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g65803_f0000", "graph_id": 65803, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g65914_f0000", "graph_id": 65914, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g65968_f0000", "graph_id": 65968, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g66026_f0000", "graph_id": 66026, "ts_class": "amine_adduct", "split": "val", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g66067_f0000", "graph_id": 66067, "ts_class": "amine_adduct", "split": "train", "reasons": ["minimum_audit_failed"]}
+{"conformer_id": "g66085_f0000", "graph_id": 66085, "ts_class": "amido", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g66191_f0000", "graph_id": 66191, "ts_class": "OA", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g00546_OA-TS_000", "graph_id": 546, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g00592_OA-TS_001", "graph_id": 592, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g01267_OA-TS_005", "graph_id": 1267, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g01274_OA-TS_006", "graph_id": 1274, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g01464_OA-TS_009", "graph_id": 1464, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g02153_OA-TS_012", "graph_id": 2153, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g03578_OA-TS_018", "graph_id": 3578, "ts_class": "OA-TS", "split": "test", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g04691_OA-TS_028", "graph_id": 4691, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g05246_OA-TS_030", "graph_id": 5246, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g07855_OA-TS_041", "graph_id": 7855, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g08285_OA-TS_046", "graph_id": 8285, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g08747_OA-TS_049", "graph_id": 8747, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g08898_OA-TS_050", "graph_id": 8898, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g10203_OA-TS_061", "graph_id": 10203, "ts_class": "OA-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g10975_OA-TS_065", "graph_id": 10975, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g11384_OA-TS_070", "graph_id": 11384, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g12632_OA-TS_080", "graph_id": 12632, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g14776_OA-TS_096", "graph_id": 14776, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g16366_OA-TS_100", "graph_id": 16366, "ts_class": "OA-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g16369_OA-TS_101", "graph_id": 16369, "ts_class": "OA-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g17736_OA-TS_111", "graph_id": 17736, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g20987_OA-TS_116", "graph_id": 20987, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g21300_OA-TS_117", "graph_id": 21300, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g22937_OA-TS_120", "graph_id": 22937, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g22959_OA-TS_121", "graph_id": 22959, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g22962_OA-TS_122", "graph_id": 22962, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g24363_OA-TS_127", "graph_id": 24363, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g24413_OA-TS_129", "graph_id": 24413, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g24559_OA-TS_131", "graph_id": 24559, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g24633_OA-TS_132", "graph_id": 24633, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g25166_OA-TS_134", "graph_id": 25166, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g25296_OA-TS_139", "graph_id": 25296, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g26143_OA-TS_145", "graph_id": 26143, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g26402_OA-TS_147", "graph_id": 26402, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g26420_OA-TS_148", "graph_id": 26420, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g26600_OA-TS_155", "graph_id": 26600, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g27296_OA-TS_168", "graph_id": 27296, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g28032_OA-TS_176", "graph_id": 28032, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g28463_OA-TS_181", "graph_id": 28463, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g28947_OA-TS_188", "graph_id": 28947, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g29112_OA-TS_196", "graph_id": 29112, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g29513_OA-TS_203", "graph_id": 29513, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g30564_OA-TS_210", "graph_id": 30564, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g30567_OA-TS_211", "graph_id": 30567, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g33118_OA-TS_229", "graph_id": 33118, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g33121_OA-TS_230", "graph_id": 33121, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g34736_OA-TS_237", "graph_id": 34736, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g34929_OA-TS_239", "graph_id": 34929, "ts_class": "OA-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g35079_OA-TS_240", "graph_id": 35079, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g35333_OA-TS_241", "graph_id": 35333, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g37398_OA-TS_244", "graph_id": 37398, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g38735_OA-TS_247", "graph_id": 38735, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g39702_OA-TS_262", "graph_id": 39702, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g40382_OA-TS_278", "graph_id": 40382, "ts_class": "OA-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g40511_OA-TS_279", "graph_id": 40511, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "restraint_not_followed"]}
+{"conformer_id": "g41457_OA-TS_285", "graph_id": 41457, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g41563_OA-TS_293", "graph_id": 41563, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g43048_OA-TS_308", "graph_id": 43048, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g43054_OA-TS_309", "graph_id": 43054, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g44226_OA-TS_317", "graph_id": 44226, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g45003_OA-TS_324", "graph_id": 45003, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g45934_OA-TS_330", "graph_id": 45934, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g46909_OA-TS_334", "graph_id": 46909, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g47750_OA-TS_338", "graph_id": 47750, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g49296_OA-TS_353", "graph_id": 49296, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g50117_OA-TS_360", "graph_id": 50117, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g51973_OA-TS_369", "graph_id": 51973, "ts_class": "OA-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g52612_OA-TS_378", "graph_id": 52612, "ts_class": "OA-TS", "split": "test", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g52711_OA-TS_381", "graph_id": 52711, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g52977_OA-TS_405", "graph_id": 52977, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g53208_OA-TS_411", "graph_id": 53208, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g53438_OA-TS_414", "graph_id": 53438, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g53635_OA-TS_416", "graph_id": 53635, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g53764_OA-TS_417", "graph_id": 53764, "ts_class": "OA-TS", "split": "test", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g54080_OA-TS_426", "graph_id": 54080, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54113_OA-TS_431", "graph_id": 54113, "ts_class": "OA-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g54119_OA-TS_432", "graph_id": 54119, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54134_OA-TS_435", "graph_id": 54134, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54203_OA-TS_438", "graph_id": 54203, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54288_OA-TS_445", "graph_id": 54288, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g54312_OA-TS_451", "graph_id": 54312, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g54324_OA-TS_453", "graph_id": 54324, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g54363_OA-TS_460", "graph_id": 54363, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g54476_OA-TS_478", "graph_id": 54476, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54488_OA-TS_479", "graph_id": 54488, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54494_OA-TS_480", "graph_id": 54494, "ts_class": "OA-TS", "split": "test", "reasons": ["extra_other"]}
+{"conformer_id": "g54500_OA-TS_481", "graph_id": 54500, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54524_OA-TS_483", "graph_id": 54524, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54569_OA-TS_489", "graph_id": 54569, "ts_class": "OA-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g56710_OA-TS_550", "graph_id": 56710, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g57678_OA-TS_555", "graph_id": 57678, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g57760_OA-TS_558", "graph_id": 57760, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g57766_OA-TS_559", "graph_id": 57766, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g58108_OA-TS_569", "graph_id": 58108, "ts_class": "OA-TS", "split": "test", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g62624_OA-TS_572", "graph_id": 62624, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g63211_OA-TS_577", "graph_id": 63211, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63249_OA-TS_581", "graph_id": 63249, "ts_class": "OA-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g63334_OA-TS_589", "graph_id": 63334, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g63418_OA-TS_591", "graph_id": 63418, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63597_OA-TS_599", "graph_id": 63597, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g63612_OA-TS_601", "graph_id": 63612, "ts_class": "OA-TS", "split": "test", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g63864_OA-TS_613", "graph_id": 63864, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63883_OA-TS_614", "graph_id": 63883, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63886_OA-TS_615", "graph_id": 63886, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63946_OA-TS_617", "graph_id": 63946, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "missing_other", "restraint_not_followed"]}
+{"conformer_id": "g64001_OA-TS_620", "graph_id": 64001, "ts_class": "OA-TS", "split": "train", "reasons": ["missing_other"]}
+{"conformer_id": "g64032_OA-TS_623", "graph_id": 64032, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g64207_OA-TS_626", "graph_id": 64207, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g64377_OA-TS_630", "graph_id": 64377, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "restraint_not_followed"]}
+{"conformer_id": "g64772_OA-TS_644", "graph_id": 64772, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g65081_OA-TS_655", "graph_id": 65081, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g65217_OA-TS_658", "graph_id": 65217, "ts_class": "OA-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g65440_OA-TS_666", "graph_id": 65440, "ts_class": "OA-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g66191_OA-TS_684", "graph_id": 66191, "ts_class": "OA-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g00548_RE-TS_000", "graph_id": 548, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g00841_RE-TS_002", "graph_id": 841, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g02155_RE-TS_011", "graph_id": 2155, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g03724_RE-TS_018", "graph_id": 3724, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g03834_RE-TS_019", "graph_id": 3834, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "restraint_not_followed"]}
+{"conformer_id": "g04272_RE-TS_025", "graph_id": 4272, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g05290_RE-TS_030", "graph_id": 5290, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g07857_RE-TS_039", "graph_id": 7857, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g08134_RE-TS_041", "graph_id": 8134, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g10205_RE-TS_054", "graph_id": 10205, "ts_class": "RE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g10991_RE-TS_058", "graph_id": 10991, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g11386_RE-TS_063", "graph_id": 11386, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g11397_RE-TS_064", "graph_id": 11397, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g13036_RE-TS_081", "graph_id": 13036, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g13205_RE-TS_083", "graph_id": 13205, "ts_class": "RE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g16979_RE-TS_097", "graph_id": 16979, "ts_class": "RE-TS", "split": "test", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g17228_RE-TS_101", "graph_id": 17228, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g17348_RE-TS_102", "graph_id": 17348, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g21302_RE-TS_111", "graph_id": 21302, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g22964_RE-TS_117", "graph_id": 22964, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g23767_RE-TS_120", "graph_id": 23767, "ts_class": "RE-TS", "split": "val", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g24635_RE-TS_129", "graph_id": 24635, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g24640_RE-TS_130", "graph_id": 24640, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g25279_RE-TS_135", "graph_id": 25279, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g26404_RE-TS_145", "graph_id": 26404, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g27827_RE-TS_166", "graph_id": 27827, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g28034_RE-TS_168", "graph_id": 28034, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "restraint_not_followed"]}
+{"conformer_id": "g28048_RE-TS_169", "graph_id": 28048, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g28465_RE-TS_173", "graph_id": 28465, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g28973_RE-TS_179", "graph_id": 28973, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd", "missing_pd"]}
+{"conformer_id": "g29100_RE-TS_183", "graph_id": 29100, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g29293_RE-TS_186", "graph_id": 29293, "ts_class": "RE-TS", "split": "test", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g29515_RE-TS_190", "graph_id": 29515, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g29793_RE-TS_193", "graph_id": 29793, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g30569_RE-TS_196", "graph_id": 30569, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g30997_RE-TS_199", "graph_id": 30997, "ts_class": "RE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g31144_RE-TS_205", "graph_id": 31144, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g32519_RE-TS_209", "graph_id": 32519, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g34738_RE-TS_222", "graph_id": 34738, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g34931_RE-TS_224", "graph_id": 34931, "ts_class": "RE-TS", "split": "test", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g35069_RE-TS_225", "graph_id": 35069, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g35335_RE-TS_227", "graph_id": 35335, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g36816_RE-TS_229", "graph_id": 36816, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g37400_RE-TS_230", "graph_id": 37400, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g38737_RE-TS_233", "graph_id": 38737, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g39672_RE-TS_251", "graph_id": 39672, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g39704_RE-TS_252", "graph_id": 39704, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g39834_RE-TS_264", "graph_id": 39834, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "restraint_not_followed"]}
+{"conformer_id": "g40010_RE-TS_269", "graph_id": 40010, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g41439_RE-TS_275", "graph_id": 41439, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g41462_RE-TS_277", "graph_id": 41462, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g41667_RE-TS_284", "graph_id": 41667, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "restraint_not_followed"]}
+{"conformer_id": "g41817_RE-TS_290", "graph_id": 41817, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g42037_RE-TS_294", "graph_id": 42037, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g43056_RE-TS_301", "graph_id": 43056, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g43764_RE-TS_304", "graph_id": 43764, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g43970_RE-TS_307", "graph_id": 43970, "ts_class": "RE-TS", "split": "val", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g44906_RE-TS_315", "graph_id": 44906, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g45871_RE-TS_321", "graph_id": 45871, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g46911_RE-TS_328", "graph_id": 46911, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g47760_RE-TS_332", "graph_id": 47760, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g47811_RE-TS_333", "graph_id": 47811, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g48031_RE-TS_336", "graph_id": 48031, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g49515_RE-TS_349", "graph_id": 49515, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g49518_RE-TS_350", "graph_id": 49518, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g50119_RE-TS_352", "graph_id": 50119, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g51265_RE-TS_355", "graph_id": 51265, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "missing_other", "restraint_not_followed"]}
+{"conformer_id": "g51977_RE-TS_363", "graph_id": 51977, "ts_class": "RE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g52373_RE-TS_369", "graph_id": 52373, "ts_class": "RE-TS", "split": "test", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g52614_RE-TS_373", "graph_id": 52614, "ts_class": "RE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g52808_RE-TS_387", "graph_id": 52808, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g53761_RE-TS_410", "graph_id": 53761, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g53944_RE-TS_414", "graph_id": 53944, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54070_RE-TS_417", "graph_id": 54070, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54136_RE-TS_421", "graph_id": 54136, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54257_RE-TS_425", "graph_id": 54257, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54259_RE-TS_426", "graph_id": 54259, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54293_RE-TS_430", "graph_id": 54293, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g54302_RE-TS_432", "graph_id": 54302, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "restraint_not_followed"]}
+{"conformer_id": "g54329_RE-TS_433", "graph_id": 54329, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54344_RE-TS_434", "graph_id": 54344, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g54347_RE-TS_435", "graph_id": 54347, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "restraint_not_followed"]}
+{"conformer_id": "g54442_RE-TS_441", "graph_id": 54442, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g54478_RE-TS_444", "graph_id": 54478, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54490_RE-TS_445", "graph_id": 54490, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54496_RE-TS_446", "graph_id": 54496, "ts_class": "RE-TS", "split": "test", "reasons": ["extra_other"]}
+{"conformer_id": "g54502_RE-TS_447", "graph_id": 54502, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54589_RE-TS_456", "graph_id": 54589, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54592_RE-TS_457", "graph_id": 54592, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g54595_RE-TS_458", "graph_id": 54595, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g54622_RE-TS_459", "graph_id": 54622, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54655_RE-TS_466", "graph_id": 54655, "ts_class": "RE-TS", "split": "test", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g54671_RE-TS_469", "graph_id": 54671, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g54683_RE-TS_470", "graph_id": 54683, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g54701_RE-TS_472", "graph_id": 54701, "ts_class": "RE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g55114_RE-TS_479", "graph_id": 55114, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g55130_RE-TS_480", "graph_id": 55130, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g55141_RE-TS_481", "graph_id": 55141, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g55204_RE-TS_484", "graph_id": 55204, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g55290_RE-TS_489", "graph_id": 55290, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "restraint_not_followed"]}
+{"conformer_id": "g55378_RE-TS_491", "graph_id": 55378, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g55451_RE-TS_494", "graph_id": 55451, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g55722_RE-TS_502", "graph_id": 55722, "ts_class": "RE-TS", "split": "test", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g55783_RE-TS_504", "graph_id": 55783, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g55869_RE-TS_512", "graph_id": 55869, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g55921_RE-TS_513", "graph_id": 55921, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g56258_RE-TS_527", "graph_id": 56258, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g56712_RE-TS_541", "graph_id": 56712, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g57591_RE-TS_544", "graph_id": 57591, "ts_class": "RE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g58348_RE-TS_558", "graph_id": 58348, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g58598_RE-TS_561", "graph_id": 58598, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g62704_RE-TS_565", "graph_id": 62704, "ts_class": "RE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g63205_RE-TS_568", "graph_id": 63205, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g63251_RE-TS_573", "graph_id": 63251, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g63272_RE-TS_577", "graph_id": 63272, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g63283_RE-TS_579", "graph_id": 63283, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63336_RE-TS_582", "graph_id": 63336, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g63420_RE-TS_583", "graph_id": 63420, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g63474_RE-TS_585", "graph_id": 63474, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other", "missing_other"]}
+{"conformer_id": "g63704_RE-TS_590", "graph_id": 63704, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g63800_RE-TS_592", "graph_id": 63800, "ts_class": "RE-TS", "split": "test", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g64009_RE-TS_604", "graph_id": 64009, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g64031_RE-TS_606", "graph_id": 64031, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g64034_RE-TS_607", "graph_id": 64034, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g64396_RE-TS_614", "graph_id": 64396, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g65022_RE-TS_629", "graph_id": 65022, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g65083_RE-TS_632", "graph_id": 65083, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g65117_RE-TS_634", "graph_id": 65117, "ts_class": "RE-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g65282_RE-TS_638", "graph_id": 65282, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "missing_other", "restraint_not_followed"]}
+{"conformer_id": "g65337_RE-TS_641", "graph_id": 65337, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g65339_RE-TS_642", "graph_id": 65339, "ts_class": "RE-TS", "split": "test", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g65506_RE-TS_647", "graph_id": 65506, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "restraint_not_followed"]}
+{"conformer_id": "g65631_RE-TS_650", "graph_id": 65631, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_other", "restraint_not_followed"]}
+{"conformer_id": "g65803_RE-TS_657", "graph_id": 65803, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g65968_RE-TS_664", "graph_id": 65968, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "extra_pd", "restraint_not_followed"]}
+{"conformer_id": "g65997_RE-TS_665", "graph_id": 65997, "ts_class": "RE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g66085_RE-TS_668", "graph_id": 66085, "ts_class": "RE-TS", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g66096_RE-TS_669", "graph_id": 66096, "ts_class": "RE-TS", "split": "test", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g01725_BHE-TS_005", "graph_id": 1725, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g02155_BHE-TS_006", "graph_id": 2155, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g03087_BHE-TS_009", "graph_id": 3087, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g03580_BHE-TS_010", "graph_id": 3580, "ts_class": "BHE-TS", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g04272_BHE-TS_015", "graph_id": 4272, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g04693_BHE-TS_017", "graph_id": 4693, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g07200_BHE-TS_024", "graph_id": 7200, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g07738_BHE-TS_025", "graph_id": 7738, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_other"]}
+{"conformer_id": "g07937_BHE-TS_026", "graph_id": 7937, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g08134_BHE-TS_027", "graph_id": 8134, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd", "missing_other"]}
+{"conformer_id": "g10205_BHE-TS_037", "graph_id": 10205, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g12835_BHE-TS_048", "graph_id": 12835, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g17228_BHE-TS_064", "graph_id": 17228, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g17348_BHE-TS_065", "graph_id": 17348, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g22964_BHE-TS_069", "graph_id": 22964, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g25245_BHE-TS_078", "graph_id": 25245, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g26602_BHE-TS_088", "graph_id": 26602, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g26885_BHE-TS_089", "graph_id": 26885, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_pd", "missing_other", "trajectory_truncated"]}
+{"conformer_id": "g27655_BHE-TS_097", "graph_id": 27655, "ts_class": "BHE-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g27827_BHE-TS_099", "graph_id": 27827, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g28877_BHE-TS_105", "graph_id": 28877, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g28961_BHE-TS_108", "graph_id": 28961, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g28973_BHE-TS_110", "graph_id": 28973, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd", "missing_pd"]}
+{"conformer_id": "g28986_BHE-TS_111", "graph_id": 28986, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g28999_BHE-TS_112", "graph_id": 28999, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g29251_BHE-TS_116", "graph_id": 29251, "ts_class": "BHE-TS", "split": "val", "reasons": ["extra_pd", "missing_other"]}
+{"conformer_id": "g29293_BHE-TS_117", "graph_id": 29293, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_other", "extra_pd", "missing_other"]}
+{"conformer_id": "g29515_BHE-TS_121", "graph_id": 29515, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g30842_BHE-TS_126", "graph_id": 30842, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g31144_BHE-TS_129", "graph_id": 31144, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g34931_BHE-TS_139", "graph_id": 34931, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g35335_BHE-TS_140", "graph_id": 35335, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g38780_BHE-TS_142", "graph_id": 38780, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g39386_BHE-TS_145", "graph_id": 39386, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g39458_BHE-TS_147", "graph_id": 39458, "ts_class": "BHE-TS", "split": "val", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g39552_BHE-TS_150", "graph_id": 39552, "ts_class": "BHE-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g39594_BHE-TS_152", "graph_id": 39594, "ts_class": "BHE-TS", "split": "val", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g39772_BHE-TS_154", "graph_id": 39772, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g39791_BHE-TS_156", "graph_id": 39791, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g39797_BHE-TS_157", "graph_id": 39797, "ts_class": "BHE-TS", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g39800_BHE-TS_158", "graph_id": 39800, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g40007_BHE-TS_161", "graph_id": 40007, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g40018_BHE-TS_162", "graph_id": 40018, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g41516_BHE-TS_168", "graph_id": 41516, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g41524_BHE-TS_169", "graph_id": 41524, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g41782_BHE-TS_171", "graph_id": 41782, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g41817_BHE-TS_176", "graph_id": 41817, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g43536_BHE-TS_181", "graph_id": 43536, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g44810_BHE-TS_185", "graph_id": 44810, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g44934_BHE-TS_186", "graph_id": 44934, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g46542_BHE-TS_191", "graph_id": 46542, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g49298_BHE-TS_199", "graph_id": 49298, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g50119_BHE-TS_201", "graph_id": 50119, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g52294_BHE-TS_206", "graph_id": 52294, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g52614_BHE-TS_208", "graph_id": 52614, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g52727_BHE-TS_211", "graph_id": 52727, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_other"]}
+{"conformer_id": "g52730_BHE-TS_212", "graph_id": 52730, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g52808_BHE-TS_216", "graph_id": 52808, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g52832_BHE-TS_217", "graph_id": 52832, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g52886_BHE-TS_219", "graph_id": 52886, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g53371_BHE-TS_227", "graph_id": 53371, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g53944_BHE-TS_232", "graph_id": 53944, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54079_BHE-TS_235", "graph_id": 54079, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g54253_BHE-TS_241", "graph_id": 54253, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54257_BHE-TS_242", "graph_id": 54257, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54259_BHE-TS_243", "graph_id": 54259, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54281_BHE-TS_245", "graph_id": 54281, "ts_class": "BHE-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g54293_BHE-TS_247", "graph_id": 54293, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g54302_BHE-TS_249", "graph_id": 54302, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54425_BHE-TS_253", "graph_id": 54425, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54436_BHE-TS_254", "graph_id": 54436, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54478_BHE-TS_258", "graph_id": 54478, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54490_BHE-TS_259", "graph_id": 54490, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54502_BHE-TS_261", "graph_id": 54502, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g54547_BHE-TS_264", "graph_id": 54547, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g55176_BHE-TS_271", "graph_id": 55176, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g55204_BHE-TS_272", "graph_id": 55204, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g55309_BHE-TS_275", "graph_id": 55309, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g55378_BHE-TS_276", "graph_id": 55378, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g55729_BHE-TS_279", "graph_id": 55729, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g55867_BHE-TS_280", "graph_id": 55867, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g55921_BHE-TS_282", "graph_id": 55921, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g56258_BHE-TS_292", "graph_id": 56258, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g56330_BHE-TS_297", "graph_id": 56330, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g56712_BHE-TS_300", "graph_id": 56712, "ts_class": "BHE-TS", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g57703_BHE-TS_305", "graph_id": 57703, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g57831_BHE-TS_309", "graph_id": 57831, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g57854_BHE-TS_310", "graph_id": 57854, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g58175_BHE-TS_311", "graph_id": 58175, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g58348_BHE-TS_314", "graph_id": 58348, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd", "missing_other"]}
+{"conformer_id": "g58512_BHE-TS_316", "graph_id": 58512, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g58598_BHE-TS_317", "graph_id": 58598, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g60002_BHE-TS_319", "graph_id": 60002, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g62680_BHE-TS_320", "graph_id": 62680, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g63272_BHE-TS_326", "graph_id": 63272, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g63474_BHE-TS_332", "graph_id": 63474, "ts_class": "BHE-TS", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g63704_BHE-TS_337", "graph_id": 63704, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g64034_BHE-TS_347", "graph_id": 64034, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g64304_BHE-TS_348", "graph_id": 64304, "ts_class": "BHE-TS", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g64376_BHE-TS_349", "graph_id": 64376, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_pd"]}
+{"conformer_id": "g65022_BHE-TS_359", "graph_id": 65022, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g65319_BHE-TS_365", "graph_id": 65319, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g65568_BHE-TS_368", "graph_id": 65568, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g65631_BHE-TS_370", "graph_id": 65631, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other", "extra_pd"]}
+{"conformer_id": "g65656_BHE-TS_372", "graph_id": 65656, "ts_class": "BHE-TS", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g66197_BHE-TS_381", "graph_id": 66197, "ts_class": "BHE-TS", "split": "test", "reasons": ["extra_other"]}
+{"conformer_id": "g00840_DEP-TS-tBuO_002", "graph_id": 840, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g02154_DEP-TS-tBuO_011", "graph_id": 2154, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g02253_DEP-TS-tBuO_012", "graph_id": 2253, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_pd"]}
+{"conformer_id": "g04692_DEP-TS-tBuO_024", "graph_id": 4692, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g04695_DEP-TS-tBuO_025", "graph_id": 4695, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "missing_other"]}
+{"conformer_id": "g05289_DEP-TS-tBuO_027", "graph_id": 5289, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g06754_DEP-TS-tBuO_032", "graph_id": 6754, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g07936_DEP-TS-tBuO_036", "graph_id": 7936, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g08423_DEP-TS-tBuO_040", "graph_id": 8423, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g08748_DEP-TS-tBuO_041", "graph_id": 8748, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other", "missing_other"]}
+{"conformer_id": "g09107_DEP-TS-tBuO_044", "graph_id": 9107, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g09360_DEP-TS-tBuO_046", "graph_id": 9360, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g09696_DEP-TS-tBuO_047", "graph_id": 9696, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g10582_DEP-TS-tBuO_051", "graph_id": 10582, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g11274_DEP-TS-tBuO_053", "graph_id": 11274, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g11379_DEP-TS-tBuO_055", "graph_id": 11379, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g11385_DEP-TS-tBuO_056", "graph_id": 11385, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["already_rejected", "bond_check_unavailable", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g11684_DEP-TS-tBuO_059", "graph_id": 11684, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g11721_DEP-TS-tBuO_060", "graph_id": 11721, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g12973_DEP-TS-tBuO_067", "graph_id": 12973, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g13098_DEP-TS-tBuO_069", "graph_id": 13098, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g13458_DEP-TS-tBuO_070", "graph_id": 13458, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "missing_pd"]}
+{"conformer_id": "g13942_DEP-TS-tBuO_072", "graph_id": 13942, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g14060_DEP-TS-tBuO_073", "graph_id": 14060, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g16370_DEP-TS-tBuO_078", "graph_id": 16370, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g16493_DEP-TS-tBuO_079", "graph_id": 16493, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g17075_DEP-TS-tBuO_084", "graph_id": 17075, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta"]}
+{"conformer_id": "g17737_DEP-TS-tBuO_087", "graph_id": 17737, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g18732_DEP-TS-tBuO_089", "graph_id": 18732, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g18747_DEP-TS-tBuO_091", "graph_id": 18747, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g20988_DEP-TS-tBuO_093", "graph_id": 20988, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g22932_DEP-TS-tBuO_096", "graph_id": 22932, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g23918_DEP-TS-tBuO_103", "graph_id": 23918, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g24263_DEP-TS-tBuO_105", "graph_id": 24263, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g24431_DEP-TS-tBuO_109", "graph_id": 24431, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g24560_DEP-TS-tBuO_110", "graph_id": 24560, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g25286_DEP-TS-tBuO_116", "graph_id": 25286, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g25612_DEP-TS-tBuO_118", "graph_id": 25612, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed"]}
+{"conformer_id": "g26144_DEP-TS-tBuO_122", "graph_id": 26144, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g27495_DEP-TS-tBuO_139", "graph_id": 27495, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g27813_DEP-TS-tBuO_142", "graph_id": 27813, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g27816_DEP-TS-tBuO_143", "graph_id": 27816, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g27826_DEP-TS-tBuO_144", "graph_id": 27826, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other"]}
+{"conformer_id": "g28033_DEP-TS-tBuO_147", "graph_id": 28033, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other", "missing_other"]}
+{"conformer_id": "g28047_DEP-TS-tBuO_148", "graph_id": 28047, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g29457_DEP-TS-tBuO_167", "graph_id": 29457, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g31026_DEP-TS-tBuO_178", "graph_id": 31026, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g31143_DEP-TS-tBuO_183", "graph_id": 31143, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "missing_other", "trajectory_truncated"]}
+{"conformer_id": "g31381_DEP-TS-tBuO_184", "graph_id": 31381, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g32834_DEP-TS-tBuO_190", "graph_id": 32834, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g33119_DEP-TS-tBuO_191", "graph_id": 33119, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g34706_DEP-TS-tBuO_196", "graph_id": 34706, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g34918_DEP-TS-tBuO_199", "graph_id": 34918, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g35075_DEP-TS-tBuO_201", "graph_id": 35075, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta"]}
+{"conformer_id": "g35334_DEP-TS-tBuO_202", "graph_id": 35334, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g36815_DEP-TS-tBuO_204", "graph_id": 36815, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g39362_DEP-TS-tBuO_207", "graph_id": 39362, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g39372_DEP-TS-tBuO_208", "graph_id": 39372, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g39530_DEP-TS-tBuO_213", "graph_id": 39530, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta", "extra_other"]}
+{"conformer_id": "g39606_DEP-TS-tBuO_221", "graph_id": 39606, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g39827_DEP-TS-tBuO_232", "graph_id": 39827, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g39862_DEP-TS-tBuO_235", "graph_id": 39862, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g41458_DEP-TS-tBuO_245", "graph_id": 41458, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g41523_DEP-TS-tBuO_250", "graph_id": 41523, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g41666_DEP-TS-tBuO_253", "graph_id": 41666, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g41810_DEP-TS-tBuO_258", "graph_id": 41810, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g42036_DEP-TS-tBuO_263", "graph_id": 42036, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g42510_DEP-TS-tBuO_267", "graph_id": 42510, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["missing_pd"]}
+{"conformer_id": "g43049_DEP-TS-tBuO_269", "graph_id": 43049, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["extra_pd"]}
+{"conformer_id": "g43055_DEP-TS-tBuO_270", "graph_id": 43055, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta"]}
+{"conformer_id": "g43763_DEP-TS-tBuO_273", "graph_id": 43763, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g44215_DEP-TS-tBuO_277", "graph_id": 44215, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g44933_DEP-TS-tBuO_284", "graph_id": 44933, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["already_rejected", "restraint_not_followed"]}
+{"conformer_id": "g45512_DEP-TS-tBuO_286", "graph_id": 45512, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed"]}
+{"conformer_id": "g45870_DEP-TS-tBuO_288", "graph_id": 45870, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other"]}
+{"conformer_id": "g46297_DEP-TS-tBuO_290", "graph_id": 46297, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other", "missing_pd"]}
+{"conformer_id": "g46554_DEP-TS-tBuO_291", "graph_id": 46554, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g46878_DEP-TS-tBuO_292", "graph_id": 46878, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g46910_DEP-TS-tBuO_293", "graph_id": 46910, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["extra_other", "missing_pd"]}
+{"conformer_id": "g47888_DEP-TS-tBuO_299", "graph_id": 47888, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta"]}
+{"conformer_id": "g48030_DEP-TS-tBuO_301", "graph_id": 48030, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g48053_DEP-TS-tBuO_304", "graph_id": 48053, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g49276_DEP-TS-tBuO_309", "graph_id": 49276, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g49511_DEP-TS-tBuO_312", "graph_id": 49511, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g49517_DEP-TS-tBuO_314", "graph_id": 49517, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g51961_DEP-TS-tBuO_324", "graph_id": 51961, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g51976_DEP-TS-tBuO_326", "graph_id": 51976, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g52436_DEP-TS-tBuO_332", "graph_id": 52436, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g52613_DEP-TS-tBuO_334", "graph_id": 52613, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g52885_DEP-TS-tBuO_348", "graph_id": 52885, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g52915_DEP-TS-tBuO_349", "graph_id": 52915, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g53439_DEP-TS-tBuO_361", "graph_id": 53439, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g53943_DEP-TS-tBuO_366", "graph_id": 53943, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54105_DEP-TS-tBuO_372", "graph_id": 54105, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g54204_DEP-TS-tBuO_374", "graph_id": 54204, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "missing_pd", "restraint_not_followed"]}
+{"conformer_id": "g54252_DEP-TS-tBuO_376", "graph_id": 54252, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g54289_DEP-TS-tBuO_381", "graph_id": 54289, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g54301_DEP-TS-tBuO_384", "graph_id": 54301, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other", "extra_pd", "missing_other"]}
+{"conformer_id": "g54328_DEP-TS-tBuO_385", "graph_id": 54328, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g54346_DEP-TS-tBuO_387", "graph_id": 54346, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g54435_DEP-TS-tBuO_391", "graph_id": 54435, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g54441_DEP-TS-tBuO_392", "graph_id": 54441, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g54477_DEP-TS-tBuO_395", "graph_id": 54477, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54495_DEP-TS-tBuO_397", "graph_id": 54495, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "missing_other"]}
+{"conformer_id": "g54501_DEP-TS-tBuO_398", "graph_id": 54501, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54564_DEP-TS-tBuO_403", "graph_id": 54564, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54594_DEP-TS-tBuO_409", "graph_id": 54594, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g54621_DEP-TS-tBuO_410", "graph_id": 54621, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54632_DEP-TS-tBuO_412", "graph_id": 54632, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54650_DEP-TS-tBuO_416", "graph_id": 54650, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g54658_DEP-TS-tBuO_417", "graph_id": 54658, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g54682_DEP-TS-tBuO_418", "graph_id": 54682, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g55011_DEP-TS-tBuO_421", "graph_id": 55011, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g55035_DEP-TS-tBuO_422", "graph_id": 55035, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g55203_DEP-TS-tBuO_429", "graph_id": 55203, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_pd"]}
+{"conformer_id": "g55250_DEP-TS-tBuO_431", "graph_id": 55250, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["extra_other", "missing_other"]}
+{"conformer_id": "g55395_DEP-TS-tBuO_436", "graph_id": 55395, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g55456_DEP-TS-tBuO_437", "graph_id": 55456, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g55621_DEP-TS-tBuO_440", "graph_id": 55621, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g55787_DEP-TS-tBuO_444", "graph_id": 55787, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g55798_DEP-TS-tBuO_445", "graph_id": 55798, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g55815_DEP-TS-tBuO_446", "graph_id": 55815, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g55947_DEP-TS-tBuO_452", "graph_id": 55947, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g56065_DEP-TS-tBuO_456", "graph_id": 56065, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g56443_DEP-TS-tBuO_472", "graph_id": 56443, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta"]}
+{"conformer_id": "g56549_DEP-TS-tBuO_474", "graph_id": 56549, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["bond_check_unavailable"]}
+{"conformer_id": "g56569_DEP-TS-tBuO_475", "graph_id": 56569, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g56711_DEP-TS-tBuO_478", "graph_id": 56711, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g57853_DEP-TS-tBuO_489", "graph_id": 57853, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd", "restraint_not_followed"]}
+{"conformer_id": "g57883_DEP-TS-tBuO_490", "graph_id": 57883, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g58174_DEP-TS-tBuO_491", "graph_id": 58174, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["extra_other", "missing_other"]}
+{"conformer_id": "g58779_DEP-TS-tBuO_498", "graph_id": 58779, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta"]}
+{"conformer_id": "g63212_DEP-TS-tBuO_505", "graph_id": 63212, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g63215_DEP-TS-tBuO_506", "graph_id": 63215, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g63250_DEP-TS-tBuO_509", "graph_id": 63250, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta", "extra_other"]}
+{"conformer_id": "g63259_DEP-TS-tBuO_511", "graph_id": 63259, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "trajectory_truncated"]}
+{"conformer_id": "g63335_DEP-TS-tBuO_518", "graph_id": 63335, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g63419_DEP-TS-tBuO_519", "graph_id": 63419, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g63601_DEP-TS-tBuO_523", "graph_id": 63601, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g63818_DEP-TS-tBuO_527", "graph_id": 63818, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "missing_other"]}
+{"conformer_id": "g64215_DEP-TS-tBuO_537", "graph_id": 64215, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g64303_DEP-TS-tBuO_539", "graph_id": 64303, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g64612_DEP-TS-tBuO_544", "graph_id": 64612, "ts_class": "DEP-TS-tBuO", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g64835_DEP-TS-tBuO_549", "graph_id": 64835, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other"]}
+{"conformer_id": "g64864_DEP-TS-tBuO_551", "graph_id": 64864, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g64896_DEP-TS-tBuO_552", "graph_id": 64896, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g65021_DEP-TS-tBuO_554", "graph_id": 65021, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g65077_DEP-TS-tBuO_556", "graph_id": 65077, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g65160_DEP-TS-tBuO_558", "graph_id": 65160, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g65218_DEP-TS-tBuO_559", "graph_id": 65218, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g65249_DEP-TS-tBuO_560", "graph_id": 65249, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g65432_DEP-TS-tBuO_566", "graph_id": 65432, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g65705_DEP-TS-tBuO_573", "graph_id": 65705, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g65948_DEP-TS-tBuO_579", "graph_id": 65948, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g66067_DEP-TS-tBuO_582", "graph_id": 66067, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g66095_DEP-TS-tBuO_583", "graph_id": 66095, "ts_class": "DEP-TS-tBuO", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g66216_DEP-TS-tBuO_589", "graph_id": 66216, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g66243_DEP-TS-tBuO_590", "graph_id": 66243, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g66389_DEP-TS-tBuO_591", "graph_id": 66389, "ts_class": "DEP-TS-tBuO", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g00593_DEP-TS-MTBD_001", "graph_id": 593, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_pd", "missing_pd"]}
+{"conformer_id": "g00840_DEP-TS-MTBD_002", "graph_id": 840, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g00958_DEP-TS-MTBD_003", "graph_id": 958, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g02154_DEP-TS-MTBD_011", "graph_id": 2154, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g04450_DEP-TS-MTBD_023", "graph_id": 4450, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g04692_DEP-TS-MTBD_024", "graph_id": 4692, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g04695_DEP-TS-MTBD_025", "graph_id": 4695, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd", "missing_pd"]}
+{"conformer_id": "g05247_DEP-TS-MTBD_026", "graph_id": 5247, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g05289_DEP-TS-MTBD_027", "graph_id": 5289, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "trajectory_truncated"]}
+{"conformer_id": "g05712_DEP-TS-MTBD_028", "graph_id": 5712, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g06238_DEP-TS-MTBD_030", "graph_id": 6238, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other"]}
+{"conformer_id": "g06754_DEP-TS-MTBD_032", "graph_id": 6754, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g08316_DEP-TS-MTBD_039", "graph_id": 8316, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g08423_DEP-TS-MTBD_040", "graph_id": 8423, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other"]}
+{"conformer_id": "g08748_DEP-TS-MTBD_041", "graph_id": 8748, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g08899_DEP-TS-MTBD_042", "graph_id": 8899, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g09027_DEP-TS-MTBD_043", "graph_id": 9027, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g09107_DEP-TS-MTBD_044", "graph_id": 9107, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g09268_DEP-TS-MTBD_045", "graph_id": 9268, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g09696_DEP-TS-MTBD_047", "graph_id": 9696, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g10204_DEP-TS-MTBD_049", "graph_id": 10204, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["extra_pd", "missing_pd"]}
+{"conformer_id": "g10582_DEP-TS-MTBD_051", "graph_id": 10582, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd", "trajectory_truncated"]}
+{"conformer_id": "g11274_DEP-TS-MTBD_053", "graph_id": 11274, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g11684_DEP-TS-MTBD_059", "graph_id": 11684, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g12636_DEP-TS-MTBD_064", "graph_id": 12636, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g12793_DEP-TS-MTBD_066", "graph_id": 12793, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g12973_DEP-TS-MTBD_067", "graph_id": 12973, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g13098_DEP-TS-MTBD_069", "graph_id": 13098, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g13939_DEP-TS-MTBD_071", "graph_id": 13939, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g13942_DEP-TS-MTBD_072", "graph_id": 13942, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g14060_DEP-TS-MTBD_073", "graph_id": 14060, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["bond_check_unavailable", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g16370_DEP-TS-MTBD_078", "graph_id": 16370, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g16582_DEP-TS-MTBD_080", "graph_id": 16582, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g17737_DEP-TS-MTBD_087", "graph_id": 17737, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g18732_DEP-TS-MTBD_089", "graph_id": 18732, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g20988_DEP-TS-MTBD_093", "graph_id": 20988, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g21301_DEP-TS-MTBD_094", "graph_id": 21301, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g22963_DEP-TS-MTBD_100", "graph_id": 22963, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g23918_DEP-TS-MTBD_103", "graph_id": 23918, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other"]}
+{"conformer_id": "g24163_DEP-TS-MTBD_104", "graph_id": 24163, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g24431_DEP-TS-MTBD_109", "graph_id": 24431, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other", "missing_other"]}
+{"conformer_id": "g24560_DEP-TS-MTBD_110", "graph_id": 24560, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g24847_DEP-TS-MTBD_112", "graph_id": 24847, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g25278_DEP-TS-MTBD_115", "graph_id": 25278, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g26144_DEP-TS-MTBD_122", "graph_id": 26144, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g26430_DEP-TS-MTBD_126", "graph_id": 26430, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["extra_other"]}
+{"conformer_id": "g26601_DEP-TS-MTBD_129", "graph_id": 26601, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g26648_DEP-TS-MTBD_130", "graph_id": 26648, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g26884_DEP-TS-MTBD_132", "graph_id": 26884, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "extra_pd", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g27813_DEP-TS-MTBD_142", "graph_id": 27813, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g27826_DEP-TS-MTBD_144", "graph_id": 27826, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "trajectory_truncated"]}
+{"conformer_id": "g28047_DEP-TS-MTBD_148", "graph_id": 28047, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "trajectory_truncated"]}
+{"conformer_id": "g28208_DEP-TS-MTBD_149", "graph_id": 28208, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g28310_DEP-TS-MTBD_150", "graph_id": 28310, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g28876_DEP-TS-MTBD_153", "graph_id": 28876, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other"]}
+{"conformer_id": "g28930_DEP-TS-MTBD_155", "graph_id": 28930, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g29514_DEP-TS-MTBD_169", "graph_id": 29514, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other", "missing_other"]}
+{"conformer_id": "g29630_DEP-TS-MTBD_171", "graph_id": 29630, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g31026_DEP-TS-MTBD_178", "graph_id": 31026, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g31028_DEP-TS-MTBD_179", "graph_id": 31028, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g31143_DEP-TS-MTBD_183", "graph_id": 31143, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "missing_pd", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g32518_DEP-TS-MTBD_186", "graph_id": 32518, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g32834_DEP-TS-MTBD_190", "graph_id": 32834, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g33119_DEP-TS-MTBD_191", "graph_id": 33119, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g34315_DEP-TS-MTBD_195", "graph_id": 34315, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g34737_DEP-TS-MTBD_198", "graph_id": 34737, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g35075_DEP-TS-MTBD_201", "graph_id": 35075, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other"]}
+{"conformer_id": "g35334_DEP-TS-MTBD_202", "graph_id": 35334, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd", "missing_pd"]}
+{"conformer_id": "g36815_DEP-TS-MTBD_204", "graph_id": 36815, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g39362_DEP-TS-MTBD_207", "graph_id": 39362, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other", "missing_pd"]}
+{"conformer_id": "g39372_DEP-TS-MTBD_208", "graph_id": 39372, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "missing_pd", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g39394_DEP-TS-MTBD_211", "graph_id": 39394, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g39530_DEP-TS-MTBD_213", "graph_id": 39530, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g39671_DEP-TS-MTBD_222", "graph_id": 39671, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["missing_pd"]}
+{"conformer_id": "g39771_DEP-TS-MTBD_225", "graph_id": 39771, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_other", "missing_pd"]}
+{"conformer_id": "g39827_DEP-TS-MTBD_232", "graph_id": 39827, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g39862_DEP-TS-MTBD_235", "graph_id": 39862, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g41458_DEP-TS-MTBD_245", "graph_id": 41458, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g41461_DEP-TS-MTBD_246", "graph_id": 41461, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g41523_DEP-TS-MTBD_250", "graph_id": 41523, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g41666_DEP-TS-MTBD_253", "graph_id": 41666, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g41797_DEP-TS-MTBD_256", "graph_id": 41797, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g41810_DEP-TS-MTBD_258", "graph_id": 41810, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g42036_DEP-TS-MTBD_263", "graph_id": 42036, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g42510_DEP-TS-MTBD_267", "graph_id": 42510, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["missing_pd"]}
+{"conformer_id": "g43061_DEP-TS-MTBD_271", "graph_id": 43061, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g43763_DEP-TS-MTBD_273", "graph_id": 43763, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["extra_other"]}
+{"conformer_id": "g44215_DEP-TS-MTBD_277", "graph_id": 44215, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g44230_DEP-TS-MTBD_279", "graph_id": 44230, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g44248_DEP-TS-MTBD_280", "graph_id": 44248, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g44743_DEP-TS-MTBD_281", "graph_id": 44743, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["missing_pd"]}
+{"conformer_id": "g44809_DEP-TS-MTBD_282", "graph_id": 44809, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g45512_DEP-TS-MTBD_286", "graph_id": 45512, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g45870_DEP-TS-MTBD_288", "graph_id": 45870, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g46297_DEP-TS-MTBD_290", "graph_id": 46297, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g46554_DEP-TS-MTBD_291", "graph_id": 46554, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g46910_DEP-TS-MTBD_293", "graph_id": 46910, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["extra_other", "missing_pd"]}
+{"conformer_id": "g47413_DEP-TS-MTBD_296", "graph_id": 47413, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g48030_DEP-TS-MTBD_301", "graph_id": 48030, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g49156_DEP-TS-MTBD_308", "graph_id": 49156, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["missing_pd"]}
+{"conformer_id": "g49276_DEP-TS-MTBD_309", "graph_id": 49276, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other"]}
+{"conformer_id": "g49508_DEP-TS-MTBD_311", "graph_id": 49508, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g49517_DEP-TS-MTBD_314", "graph_id": 49517, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_pd", "missing_pd"]}
+{"conformer_id": "g50118_DEP-TS-MTBD_316", "graph_id": 50118, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g51673_DEP-TS-MTBD_320", "graph_id": 51673, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "missing_other", "missing_pd"]}
+{"conformer_id": "g51961_DEP-TS-MTBD_324", "graph_id": 51961, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g51963_DEP-TS-MTBD_325", "graph_id": 51963, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["missing_pd"]}
+{"conformer_id": "g51976_DEP-TS-MTBD_326", "graph_id": 51976, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "missing_other"]}
+{"conformer_id": "g52436_DEP-TS-MTBD_332", "graph_id": 52436, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g52553_DEP-TS-MTBD_333", "graph_id": 52553, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g52613_DEP-TS-MTBD_334", "graph_id": 52613, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g52772_DEP-TS-MTBD_342", "graph_id": 52772, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g52791_DEP-TS-MTBD_343", "graph_id": 52791, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g52807_DEP-TS-MTBD_345", "graph_id": 52807, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g52885_DEP-TS-MTBD_348", "graph_id": 52885, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta"]}
+{"conformer_id": "g52915_DEP-TS-MTBD_349", "graph_id": 52915, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g52978_DEP-TS-MTBD_356", "graph_id": 52978, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g53560_DEP-TS-MTBD_362", "graph_id": 53560, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g53943_DEP-TS-MTBD_366", "graph_id": 53943, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd"]}
+{"conformer_id": "g54105_DEP-TS-MTBD_372", "graph_id": 54105, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["bond_check_unavailable"]}
+{"conformer_id": "g54204_DEP-TS-MTBD_374", "graph_id": 54204, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g54252_DEP-TS-MTBD_376", "graph_id": 54252, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g54280_DEP-TS-MTBD_380", "graph_id": 54280, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["missing_pd"]}
+{"conformer_id": "g54289_DEP-TS-MTBD_381", "graph_id": 54289, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other", "missing_other"]}
+{"conformer_id": "g54301_DEP-TS-MTBD_384", "graph_id": 54301, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g54328_DEP-TS-MTBD_385", "graph_id": 54328, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "missing_other"]}
+{"conformer_id": "g54346_DEP-TS-MTBD_387", "graph_id": 54346, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other"]}
+{"conformer_id": "g54409_DEP-TS-MTBD_389", "graph_id": 54409, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g54435_DEP-TS-MTBD_391", "graph_id": 54435, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g54441_DEP-TS-MTBD_392", "graph_id": 54441, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g54456_DEP-TS-MTBD_394", "graph_id": 54456, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g54477_DEP-TS-MTBD_395", "graph_id": 54477, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54489_DEP-TS-MTBD_396", "graph_id": 54489, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other"]}
+{"conformer_id": "g54495_DEP-TS-MTBD_397", "graph_id": 54495, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["extra_other"]}
+{"conformer_id": "g54501_DEP-TS-MTBD_398", "graph_id": 54501, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g54543_DEP-TS-MTBD_400", "graph_id": 54543, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g54549_DEP-TS-MTBD_402", "graph_id": 54549, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g54564_DEP-TS-MTBD_403", "graph_id": 54564, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g54570_DEP-TS-MTBD_404", "graph_id": 54570, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other"]}
+{"conformer_id": "g54579_DEP-TS-MTBD_405", "graph_id": 54579, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["already_rejected", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g54621_DEP-TS-MTBD_410", "graph_id": 54621, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g54638_DEP-TS-MTBD_414", "graph_id": 54638, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd", "missing_pd"]}
+{"conformer_id": "g54802_DEP-TS-MTBD_419", "graph_id": 54802, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g55113_DEP-TS-MTBD_424", "graph_id": 55113, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g55203_DEP-TS-MTBD_429", "graph_id": 55203, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_other"]}
+{"conformer_id": "g55250_DEP-TS-MTBD_431", "graph_id": 55250, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd", "restraint_not_followed"]}
+{"conformer_id": "g55395_DEP-TS-MTBD_436", "graph_id": 55395, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g55456_DEP-TS-MTBD_437", "graph_id": 55456, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g55621_DEP-TS-MTBD_440", "graph_id": 55621, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g55698_DEP-TS-MTBD_441", "graph_id": 55698, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g55782_DEP-TS-MTBD_443", "graph_id": 55782, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g55787_DEP-TS-MTBD_444", "graph_id": 55787, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g55798_DEP-TS-MTBD_445", "graph_id": 55798, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g55815_DEP-TS-MTBD_446", "graph_id": 55815, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g55947_DEP-TS-MTBD_452", "graph_id": 55947, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "missing_other"]}
+{"conformer_id": "g56065_DEP-TS-MTBD_456", "graph_id": 56065, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g56185_DEP-TS-MTBD_460", "graph_id": 56185, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g56257_DEP-TS-MTBD_464", "graph_id": 56257, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g56260_DEP-TS-MTBD_465", "graph_id": 56260, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "missing_other"]}
+{"conformer_id": "g56329_DEP-TS-MTBD_470", "graph_id": 56329, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other"]}
+{"conformer_id": "g56443_DEP-TS-MTBD_472", "graph_id": 56443, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g56711_DEP-TS-MTBD_478", "graph_id": 56711, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g56864_DEP-TS-MTBD_480", "graph_id": 56864, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["missing_pd"]}
+{"conformer_id": "g57767_DEP-TS-MTBD_487", "graph_id": 57767, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g57830_DEP-TS-MTBD_488", "graph_id": 57830, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g57883_DEP-TS-MTBD_490", "graph_id": 57883, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g58174_DEP-TS-MTBD_491", "graph_id": 58174, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["extra_other", "missing_pd"]}
+{"conformer_id": "g62703_DEP-TS-MTBD_501", "graph_id": 62703, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g63224_DEP-TS-MTBD_507", "graph_id": 63224, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["missing_pd"]}
+{"conformer_id": "g63259_DEP-TS-MTBD_511", "graph_id": 63259, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["bond_check_unavailable", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g63265_DEP-TS-MTBD_512", "graph_id": 63265, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g63271_DEP-TS-MTBD_513", "graph_id": 63271, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g63299_DEP-TS-MTBD_516", "graph_id": 63299, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g63335_DEP-TS-MTBD_518", "graph_id": 63335, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g63419_DEP-TS-MTBD_519", "graph_id": 63419, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g63601_DEP-TS-MTBD_523", "graph_id": 63601, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g63676_DEP-TS-MTBD_524", "graph_id": 63676, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g63745_DEP-TS-MTBD_525", "graph_id": 63745, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g63811_DEP-TS-MTBD_526", "graph_id": 63811, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_pd"]}
+{"conformer_id": "g63858_DEP-TS-MTBD_530", "graph_id": 63858, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g64002_DEP-TS-MTBD_535", "graph_id": 64002, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd", "missing_pd"]}
+{"conformer_id": "g64011_DEP-TS-MTBD_536", "graph_id": 64011, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g64215_DEP-TS-MTBD_537", "graph_id": 64215, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other", "extra_pd", "missing_other"]}
+{"conformer_id": "g64241_DEP-TS-MTBD_538", "graph_id": 64241, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["missing_pd"]}
+{"conformer_id": "g64303_DEP-TS-MTBD_539", "graph_id": 64303, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g64375_DEP-TS-MTBD_540", "graph_id": 64375, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["extra_other"]}
+{"conformer_id": "g64525_DEP-TS-MTBD_542", "graph_id": 64525, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_pd"]}
+{"conformer_id": "g64612_DEP-TS-MTBD_544", "graph_id": 64612, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["base_bonds_delta", "missing_other"]}
+{"conformer_id": "g64678_DEP-TS-MTBD_546", "graph_id": 64678, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other"]}
+{"conformer_id": "g64835_DEP-TS-MTBD_549", "graph_id": 64835, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g65021_DEP-TS-MTBD_554", "graph_id": 65021, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "missing_pd"]}
+{"conformer_id": "g65160_DEP-TS-MTBD_558", "graph_id": 65160, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g65218_DEP-TS-MTBD_559", "graph_id": 65218, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed", "trajectory_truncated"]}
+{"conformer_id": "g65249_DEP-TS-MTBD_560", "graph_id": 65249, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g65281_DEP-TS-MTBD_561", "graph_id": 65281, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta"]}
+{"conformer_id": "g65422_DEP-TS-MTBD_565", "graph_id": 65422, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g65432_DEP-TS-MTBD_566", "graph_id": 65432, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "extra_pd", "missing_other", "restraint_not_followed"]}
+{"conformer_id": "g65567_DEP-TS-MTBD_568", "graph_id": 65567, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_other"]}
+{"conformer_id": "g65705_DEP-TS-MTBD_573", "graph_id": 65705, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["extra_pd", "missing_pd"]}
+{"conformer_id": "g65802_DEP-TS-MTBD_575", "graph_id": 65802, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g65914_DEP-TS-MTBD_577", "graph_id": 65914, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g65953_DEP-TS-MTBD_580", "graph_id": 65953, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g66067_DEP-TS-MTBD_582", "graph_id": 66067, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g66095_DEP-TS-MTBD_583", "graph_id": 66095, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other", "missing_pd"]}
+{"conformer_id": "g66179_DEP-TS-MTBD_585", "graph_id": 66179, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["already_rejected", "base_bonds_delta", "extra_other", "missing_other", "restraint_not_followed"]}
+{"conformer_id": "g66192_DEP-TS-MTBD_586", "graph_id": 66192, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}
+{"conformer_id": "g66196_DEP-TS-MTBD_587", "graph_id": 66196, "ts_class": "DEP-TS-MTBD", "split": "test", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g66204_DEP-TS-MTBD_588", "graph_id": 66204, "ts_class": "DEP-TS-MTBD", "split": "val", "reasons": ["missing_pd"]}
+{"conformer_id": "g66216_DEP-TS-MTBD_589", "graph_id": 66216, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["base_bonds_delta", "extra_other", "missing_other"]}
+{"conformer_id": "g75404_DEP-TS-MTBD_596", "graph_id": 75404, "ts_class": "DEP-TS-MTBD", "split": "train", "reasons": ["missing_pd"]}

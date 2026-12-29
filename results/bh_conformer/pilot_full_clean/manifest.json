@@ -1,0 +1,57 @@
+{
+  "schema": "bh_conformer.pilot_full_clean.results.v1",
+  "source_parquet": {
+    "path": "dataset/bh_conformer/pilot_full_clean/units_records.parquet",
+    "sha256": "a97122658f7c4c63c7ee8c31d25e935a3eddbd2289db7d343bdf7a53c310f9ce",
+    "rows": 4117,
+    "split_counts": {
+      "train": 3092,
+      "val": 553,
+      "test": 472
+    }
+  },
+  "builder": {
+    "script": "notebook/bh_conformer/pilot_full_clean/build_pilot_npy.py",
+    "link_rc": false,
+    "data_enhance": false,
+    "rules": {
+      "mol_rebuild": "units_smiles (removeHs=False) + DATIVE bonds from AddHs(MolFromSmiles(smiles)) mapped via smiles_to_input_order; DEP-TS partner fragment from partner_atom_range validated against symbols",
+      "template_L_reactive_atoms": "20 x -1 in the .npy tuple; parquet reactive_atom_indexes unchanged",
+      "reactive_atom_indexes": "authoritative from staged parquet (non-L records)",
+      "rc_geometry": "generate_rc_geometry_indices(max_bond_num=25, max_angle_num=25) unchanged",
+      "k7_cap": {
+        "records_with_k7": 1121,
+        "angle_triplets_per_k7_record": 35,
+        "angle_cap": 25,
+        "dropped_per_k7_record": 10,
+        "note": "known pilot limitation from #6 Q5"
+      },
+      "bond_type_columns": 5,
+      "pd_dative_bond_type_index": 4
+    }
+  },
+  "outputs": {
+    "train": {
+      "path": "results/bh_conformer/pilot_full_clean/bh_train_0.npy",
+      "file": "bh_train_0.npy",
+      "sha256": "b067c11be7c053140948b751a50a33000101bd4fc5f9283b4e630dae79b6e6d5",
+      "bytes": 86443790,
+      "n_records": 3092
+    },
+    "val": {
+      "path": "results/bh_conformer/pilot_full_clean/bh_val_0.npy",
+      "file": "bh_val_0.npy",
+      "sha256": "7ac9046ca7c83982b45208b785916f550d9ffdf934b4eca9a4c92036e75458b2",
+      "bytes": 16166090,
+      "n_records": 553
+    },
+    "test": {
+      "path": "results/bh_conformer/pilot_full_clean/bh_test_0.npy",
+      "file": "bh_test_0.npy",
+      "sha256": "d85b1dc5e88de3f51093ac403fd28ffc1cba1388b3cbaf995bac488b1bce0345",
+      "bytes": 12914219,
+      "n_records": 472
+    }
+  },
+  "total_records": 4117
+}

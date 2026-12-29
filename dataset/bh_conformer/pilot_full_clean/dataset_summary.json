@@ -1,0 +1,192 @@
+{
+  "schema": "bh_conformer.units_dataset.v1",
+  "generated_at": "2026-12-24T08:42:13Z",
+  "route": "pure_rdkit_zero_arrow_fragment_export (molop/libopenbabel bypassed cleanly)",
+  "out_dir": "<source-dir>",
+  "n_records": 4117,
+  "n_pyg_eligible": 4117,
+  "n_al_qbc_isolated": 0,
+  "dataset_gate_counts": {
+    "sampling_only_for_units_training": 4117
+  },
+  "opt_conv_tier_counts": {
+    "sampling_only_xtb_md": 1924,
+    "sampling_only_xtb_steered_md": 2193
+  },
+  "n_zero_arrow_violations": 0,
+  "all_rdkit_sanitized": true,
+  "n_with_3d_coords": 4117,
+  "n_sp_pending": 4117,
+  "n_uma_converged": 0,
+  "counts_by_split": {
+    "test": 472,
+    "train": 3092,
+    "val": 553
+  },
+  "counts_by_class": {
+    "BHE-TS": 277,
+    "DEP-TS-MTBD": 370,
+    "DEP-TS-tBuO": 429,
+    "L": 142,
+    "LPd": 99,
+    "OA": 591,
+    "OA-TS": 575,
+    "RE-TS": 542,
+    "amido": 566,
+    "amine_adduct": 526
+  },
+  "counts_by_reactive_source": {
+    "metadata_reaction_center": 4117
+  },
+  "ligand_split_overlap_count": 0,
+  "ligand_split_overlaps": {},
+  "sample_records": [
+    {
+      "conformer_id": "g00001_f0000",
+      "graph_id": 1,
+      "ts_class": "L",
+      "split": "test",
+      "n_atoms": 65,
+      "n_fragments": 1,
+      "charge": 0,
+      "reactive_atom_indexes": [
+        0
+      ],
+      "reactive_atom_source": "metadata_reaction_center",
+      "units_smiles_preview": "C(C(C([H])([H])[H])(c1c([H])c([H])c([H])c(C(C([H])([H])[H])(C([H])([H])[H])[H])c1N1[C]N(c2c(C(C([H])([H])[H])(C([H])([H]"
+    },
+    {
+      "conformer_id": "g00002_f0000",
+      "graph_id": 2,
+      "ts_class": "LPd",
+      "split": "test",
+      "n_atoms": 66,
+      "n_fragments": 2,
+      "charge": 0,
+      "reactive_atom_indexes": [
+        65,
+        60
+      ],
+      "reactive_atom_source": "metadata_reaction_center",
+      "units_smiles_preview": "C(C(C([H])([H])[H])(c1c([H])c([H])c([H])c(C(C([H])([H])[H])(C([H])([H])[H])[H])c1N1C([H])=C([H])N(c2c(C(C([H])([H])[H])("
+    },
+    {
+      "conformer_id": "g00003_f0000",
+      "graph_id": 3,
+      "ts_class": "L",
+      "split": "train",
+      "n_atoms": 67,
+      "n_fragments": 1,
+      "charge": 0,
+      "reactive_atom_indexes": [
+        0
+      ],
+      "reactive_atom_source": "metadata_reaction_center",
+      "units_smiles_preview": "C(C(C([H])([H])[H])(c1c([H])c([H])c([H])c(C(C([H])([H])[H])(C([H])([H])[H])[H])c1N1[C]N(c2c(C(C([H])([H])[H])(C([H])([H]"
+    },
+    {
+      "conformer_id": "g00004_f0000",
+      "graph_id": 4,
+      "ts_class": "LPd",
+      "split": "train",
+      "n_atoms": 68,
+      "n_fragments": 2,
+      "charge": 0,
+      "reactive_atom_indexes": [
+        67,
+        62
+      ],
+      "reactive_atom_source": "metadata_reaction_center",
+      "units_smiles_preview": "C(C(C([H])([H])[H])(c1c([H])c([H])c([H])c(C(C([H])([H])[H])(C([H])([H])[H])[H])c1N1C([H])([H])C([H])([H])N(c2c(C(C([H])("
+    },
+    {
+      "conformer_id": "g00005_f0000",
+      "graph_id": 5,
+      "ts_class": "L",
+      "split": "train",
+      "n_atoms": 89,
+      "n_fragments": 1,
+      "charge": 0,
+      "reactive_atom_indexes": [
+        0
+      ],
+      "reactive_atom_source": "metadata_reaction_center",
+      "units_smiles_preview": "C(C(C(C(C([H])([H])[H])([H])[H])(c1c([H])c([H])c([H])c(C(C(C([H])([H])[H])([H])[H])(C(C([H])([H])[H])([H])[H])[H])c1N1[C"
+    },
+    {
+      "conformer_id": "g00006_f0000",
+      "graph_id": 6,
+      "ts_class": "LPd",
+      "split": "train",
+      "n_atoms": 90,
+      "n_fragments": 2,
+      "charge": 0,
+      "reactive_atom_indexes": [
+        89,
+        82
+      ],
+      "reactive_atom_source": "metadata_reaction_center",
+      "units_smiles_preview": "C(C(C(C(C([H])([H])[H])([H])[H])(c1c([H])c([H])c([H])c(C(C(C([H])([H])[H])([H])[H])(C(C([H])([H])[H])([H])[H])[H])c1N1C("
+    },
+    {
+      "conformer_id": "g00007_f0000",
+      "graph_id": 7,
+      "ts_class": "L",
+      "split": "train",
+      "n_atoms": 113,
+      "n_fragments": 1,
+      "charge": 0,
+      "reactive_atom_indexes": [
+        0
+      ],
+      "reactive_atom_source": "metadata_reaction_center",
+      "units_smiles_preview": "C(C(C(C(C(C(C([H])([H])[H])([H])[H])([H])[H])(c1c([H])c([H])c([H])c(C(C(C(C([H])([H])[H])([H])[H])([H])[H])(C(C(C([H])(["
+    },
+    {
+      "conformer_id": "g00008_f0000",
+      "graph_id": 8,
+      "ts_class": "LPd",
+      "split": "train",
+      "n_atoms": 114,
+      "n_fragments": 2,
+      "charge": 0,
+      "reactive_atom_indexes": [
+        113,
+        104
+      ],
+      "reactive_atom_source": "metadata_reaction_center",
+      "units_smiles_preview": "C(C(C(C(C(C(C([H])([H])[H])([H])[H])([H])[H])(c1c([H])c([H])c([H])c(C(C(C(C([H])([H])[H])([H])[H])([H])[H])(C(C(C([H])(["
+    },
+    {
+      "conformer_id": "g00009_f0000",
+      "graph_id": 9,
+      "ts_class": "L",
+      "split": "train",
+      "n_atoms": 47,
+      "n_fragments": 1,
+      "charge": 0,
+      "reactive_atom_indexes": [
+        0
+      ],
+      "reactive_atom_source": "metadata_reaction_center",
+      "units_smiles_preview": "C(c1c([H])c(C([H])([H])[H])c(N2[C]N(c3c(C([H])([H])[H])c([H])c(C([H])([H])[H])c([H])c3C([H])([H])[H])C([H])=C2[H])c(C([H"
+    },
+    {
+      "conformer_id": "g00010_f0000",
+      "graph_id": 10,
+      "ts_class": "LPd",
+      "split": "train",
+      "n_atoms": 48,
+      "n_fragments": 2,
+      "charge": 0,
+      "reactive_atom_indexes": [
+        47,
+        36
+      ],
+      "reactive_atom_source": "metadata_reaction_center",
+      "units_smiles_preview": "C(c1c([H])c(C([H])([H])[H])c(N2C([H])=C([H])N(c3c(C([H])([H])[H])c([H])c(C([H])([H])[H])c([H])c3C([H])([H])[H])[C]2)c(C("
+    }
+  ],
+  "sanitized": true,
+  "staged_parquet_sha256": "a97122658f7c4c63c7ee8c31d25e935a3eddbd2289db7d343bdf7a53c310f9ce"
+}
