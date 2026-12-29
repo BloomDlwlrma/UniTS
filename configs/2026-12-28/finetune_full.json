@@ -6,7 +6,7 @@
     "data_enhance": false,
     "test_name_regrex": "bh_test_0.npy",
     "loss_calc": "all",
-    "batch_size": 8,
+    "batch_size": 4,
     "hidden_nf": 128,
     "device": "cuda",
     "n_layers": 5,

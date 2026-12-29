@@ -59,7 +59,7 @@ SHARED_FINETUNE_KEYS = {
     "link_rc": False,
     "data_enhance": False,
     "n_epochs": 100,
-    "batch_size": 8,
+    "batch_size": 4,
     "reduceonplateau_metric": "val_loss",
     "rpllr_patience": 10,
     "ema_decay": 0.999,
