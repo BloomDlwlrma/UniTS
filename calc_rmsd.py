@@ -23,7 +23,10 @@ def main():
     os.makedirs(save_path, exist_ok=True)
     setup_logger(save_path)
     logging.info(str(args))
-    truth_pred_results_dict = np.load(f"{result_path}/{result_tag}/truth_pred_traj.npy",allow_pickle=True).item()
+    truth_pred_path = f"{result_path}/{result_tag}/truth_pred_traj.npy"
+    if not os.path.exists(truth_pred_path):
+        truth_pred_path = f"{result_path}/{result_tag}/truth_pred.npy"
+    truth_pred_results_dict = np.load(truth_pred_path,allow_pickle=True).item()
 
 
     logging.info(result_tag)

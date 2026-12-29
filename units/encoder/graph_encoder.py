@@ -196,9 +196,9 @@ class GraphEncoder(nn.Module):
             h = self.gnns[layer](h_list[layer],edge_index=edge_index,edge_attr=edge_attr)
             h = self.layer_norms[layer](h)
             if layer == self.gnum_layer - 1:
-                h = F.dropout(h, self.drop_ratio, training=True)
+                h = F.dropout(h, self.drop_ratio, training=self.training)
             else:
-                h = F.dropout(F.relu(h), self.drop_ratio, training=True)
+                h = F.dropout(F.relu(h), self.drop_ratio, training=self.training)
             h_list.append(h)
         if self.JK == 'last':
             node_representation = h_list[-1]
