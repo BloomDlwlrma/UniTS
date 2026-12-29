@@ -24,17 +24,35 @@ def main():
     parser.add_argument('--repeat_time', type=int, default=10)
     parser.add_argument('--save_traj', type=str_to_bool, default=True)
     parser.add_argument('--eval_root', type=str, default="./sample_traj")
+    parser.add_argument('--args_file', type=str, default=None,
+                        help='Optional .npy argument override instead of model_root/model_tag/args.npy '
+                             '(e.g. Arm 0 zero-shot pilot override).')
+    parser.add_argument('--test_data_root', type=str, default=None,
+                        help='Optional dataset_path override for the held-out test split.')
+    parser.add_argument('--num_shards', type=int, default=1,
+                        help='Number of deterministic test-set shards (round-robin, shard 0 has the remainder).')
+    parser.add_argument('--shard_index', type=int, default=0,
+                        help='Which shard (0-based) this process samples.')
+    parser.add_argument('--run_name', type=str, default=None,
+                        help='Fixed run directory name under --eval_root (default: timestamped name). '
+                             'A fixed name lets an interrupted sampling run resume the same truth_pred.npy.')
 
     start_time = time.time()
     eval_args = parser.parse_args()
-    
+
     eval_root = eval_args.eval_root
     model_tag = eval_args.model_tag
-    eval_save_path = f"{eval_root}/traj-sample-repeat-{eval_args.repeat_time}-{model_tag}-{datetime.now().strftime('%Y-%m-%d-%H-%M-%S')}"
+    if eval_args.run_name:
+        eval_save_path = f"{eval_root}/{eval_args.run_name}"
+    else:
+        eval_save_path = f"{eval_root}/traj-sample-repeat-{eval_args.repeat_time}-{model_tag}-{datetime.now().strftime('%Y-%m-%d-%H-%M-%S')}"
     os.makedirs(eval_save_path, exist_ok=True)
     setup_logger(eval_save_path)
-    args = np.load(f"{eval_args.model_root}/{model_tag}/args.npy",allow_pickle=True).item()
+    args_path = eval_args.args_file or f"{eval_args.model_root}/{model_tag}/args.npy"
+    args = np.load(args_path,allow_pickle=True).item()
     args = Args(**args)
+    if eval_args.test_data_root is not None:
+        args.dataset_path = eval_args.test_data_root
     if not hasattr(args,'dataset_type') or args.dataset_type == 1:
         dataset = MultiDataset(root=args.dataset_path,name_regrex=args.name_regrex)
     elif args.dataset_type == 2:
@@ -80,6 +98,36 @@ def main():
                                           iptgraph_type=args.iptgraph_type)
 
     logging.info(f"test set size: {len(test_dataset)}")
+    test_dataset_size = len(test_dataset)
+    test_dataset_indices = list(range(test_dataset_size))
+    if eval_args.num_shards > 1:
+        if not (0 <= eval_args.shard_index < eval_args.num_shards):
+            raise ValueError(f"--shard_index must be in [0, {eval_args.num_shards}), got {eval_args.shard_index}")
+        test_dataset_indices = list(range(eval_args.shard_index, test_dataset_size, eval_args.num_shards))
+        test_dataset = test_dataset[test_dataset_indices]
+        shard_suffix = f"-shard{eval_args.shard_index:03d}of{eval_args.num_shards:03d}"
+        if eval_args.run_name:
+            # A fixed run_name defines the final directory: when the caller already
+            # put the shard suffix in it, do not append it a second time.
+            if not eval_args.run_name.endswith(shard_suffix):
+                eval_save_path = f"{eval_save_path}{shard_suffix}"
+        else:
+            eval_save_path = f"{eval_save_path}{shard_suffix}"
+        os.makedirs(eval_save_path, exist_ok=True)
+        logging.info(f"[INFO] Shard {eval_args.shard_index}/{eval_args.num_shards}: "
+                     f"{len(test_dataset)} of {test_dataset_size} test records")
+    results_path = f"{eval_save_path}/truth_pred.npy" if not eval_args.save_traj else f"{eval_save_path}/truth_pred_traj.npy"
+    # Resume sampling an interrupted run in place: reuse the existing results
+    # dict keyed by the original 0-based test record index, sample the missing
+    # records in ascending index order, and save after each batch.
+    results = {}
+    if os.path.exists(results_path):
+        results = np.load(results_path, allow_pickle=True).item()
+        logging.info(f"[INFO] Resuming: {len(results)} records already in {results_path}")
+    pending_indices = [index for index in test_dataset_indices if index not in results]
+    if len(pending_indices) < len(test_dataset_indices):
+        test_dataset = test_dataset[pending_indices]
+        logging.info(f"[INFO] {len(pending_indices)} of {len(test_dataset_indices)} records remain to sample")
     test_dataloader = DataLoader(test_dataset, batch_size=eval_args.batch_size, shuffle=False, num_workers=args.num_workers)
     if args.condition_time:
         if hasattr(args,'time_embed_dim'):
@@ -190,14 +238,12 @@ def main():
 
     model.eval()
     tot_batch = len(test_dataloader)
-    batch_idx = 0
     torch.manual_seed(args.seed)
     logging.info(f"[INFO] random seed = {args.seed}")
+    pending_cursor = 0
     with torch.no_grad():
-        results = {}
-        for data in test_dataloader:
-            batch_idx += 1
-            logging.info(f"[INFO] batch_idx = {batch_idx}/{tot_batch} ...")
+        for batch_idx, data in enumerate(test_dataloader):
+            logging.info(f"[INFO] batch_idx = {batch_idx + 1}/{tot_batch} ...")
             data = data.to(device)
             x_truth,node_mask = split_and_padding(data.mol_coords.cpu(),data.batch.cpu(),3)
             mol_xyz_truth_lst = []
@@ -206,7 +252,7 @@ def main():
                 mol_node_mask = node_mask[data_idx]
                 mol_xyz_truth = mol_xyz_truth[mol_node_mask.bool().squeeze()].numpy()
                 mol_xyz_truth_lst.append(mol_xyz_truth)
-                
+
             pred_final_lst = []
             pred_traj_lst = []
             for _ in range(eval_args.repeat_time):
@@ -217,20 +263,18 @@ def main():
                 pred_traj_lst.append(x_traj)
             pred_final_lst = np.array(pred_final_lst)
             pred_traj_lst = np.array(pred_traj_lst)
-            if not eval_args.save_traj:
-                batch_info = {"batch_idx": batch_idx, "truth_xyz": mol_xyz_truth_lst, "pred_xyz": pred_final_lst, "node_mask": node_mask, "mol_atoms": mol_atoms}
-            else:
-                batch_info = {"batch_idx": batch_idx, "truth_xyz": mol_xyz_truth_lst, "pred_xyz": pred_final_lst, "pred_traj": pred_traj_lst, "node_mask": node_mask, "mol_atoms": mol_atoms}
-            results[batch_idx] = batch_info
-            logging.info(f"[INFO] Saving results...")
-            if not eval_args.save_traj:
-                np.save(f"{eval_save_path}/truth_pred.npy", 
-                        results)
-            else:
-                np.save(f"{eval_save_path}/truth_pred_traj.npy", 
-                        results)
+            batch_size_actual = len(mol_xyz_truth_lst)
+            batch_record_indices = pending_indices[pending_cursor:pending_cursor + batch_size_actual]
+            pending_cursor += batch_size_actual
+            for local_idx, record_index in enumerate(batch_record_indices):
+                if not eval_args.save_traj:
+                    batch_info = {"batch_idx": record_index, "truth_xyz": mol_xyz_truth_lst[local_idx], "pred_xyz": pred_final_lst[:, local_idx], "node_mask": node_mask[local_idx], "mol_atoms": mol_atoms[local_idx]}
+                else:
+                    batch_info = {"batch_idx": record_index, "truth_xyz": mol_xyz_truth_lst[local_idx], "pred_xyz": pred_final_lst[:, local_idx], "pred_traj": pred_traj_lst[:, :, local_idx], "node_mask": node_mask[local_idx], "mol_atoms": mol_atoms[local_idx]}
+                results[int(record_index)] = batch_info
+            logging.info(f"[INFO] Saving results ({len(results)} records)...")
+            np.save(results_path, results)
 
-    
     end_time = time.time()
     logging.info(f"[INFO] all sampling trajs are saved, repeat {eval_args.repeat_time} time, time eclapsed: {end_time - start_time:.4f} seconds")
     

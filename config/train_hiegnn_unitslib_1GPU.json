@@ -114,5 +114,12 @@
     "equif_ffn_hidden_channels": 64,
     "lmax": 8,
     "mmax": 2,
-    "tot_steps": 8780000
+    "tot_steps": 8780000,
+    "init_checkpoint": null,
+    "freeze_mol_encoder": false,
+    "freeze_rct_cent_encoder": false,
+    "encoder_learning_rate": null,
+    "unfreeze_epoch": null,
+    "reduceonplateau_metric": "train_nll",
+    "validation_name_regrex": ""
 }
