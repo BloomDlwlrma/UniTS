@@ -251,15 +251,38 @@ def load_resume_checkpoint(save_path, model, model_ema, optim, scheduler, gradno
     RNG state and best-so-far validation losses. When the checkpoint recorded that
     progressive-unfrozen encoders had been released, ``release_frozen_encoders`` is
     called before loading the optimizer state so the extra param group matches.
-    Returns ``(start_epoch, best_loss, best_rcloss, best_nll)`` where
-    ``start_epoch`` is the next epoch to run (saved epoch + 1).
+    This follows the checkpoint state, not the current config's ``unfreeze_epoch``
+    (which may be null on a resumed config), so a resumed run keeps its released
+    encoders trainable and its optimizer param groups aligned.
+    Returns ``(start_epoch, best_loss, best_rcloss, best_nll, encoders_released)``
+    where ``start_epoch`` is the next epoch to run (saved epoch + 1) and
+    ``encoders_released`` tells the caller whether the encoders are already
+    trainable (so the unfreeze step must not run again).
     """
     checkpoint_path = f"{save_path}/last_full_model.pth"
     checkpoint = torch.load(checkpoint_path, map_location="cpu")
     model.load_state_dict(checkpoint["model"])
     model_ema.load_state_dict(checkpoint.get("model_ema", checkpoint["model"]))
-    if checkpoint.get("encoders_released", False) and args is not None and args.unfreeze_epoch is not None:
+    encoders_released = bool(checkpoint.get("encoders_released", False))
+    if encoders_released:
+        if args is None:
+            raise ValueError(
+                "load_resume_checkpoint requires args to restore a checkpoint with "
+                "encoders_released=True"
+            )
         release_frozen_encoders(args, model, optim, scheduler)
+        if len(optim.param_groups) != len(checkpoint["optim"]["param_groups"]):
+            raise ValueError(
+                "Cannot resume checkpoint with encoders_released=True: the optimizer has "
+                f"{len(optim.param_groups)} param group(s) but the checkpoint has "
+                f"{len(checkpoint['optim']['param_groups'])}. Keep the freeze_*_encoder "
+                "flags enabled in the resume config so the released encoders are "
+                "restored into the same optimizer param groups."
+            )
+        _log_checkpoint_message(
+            f"[INFO] Restored released encoders from checkpoint (encoders_released=True, "
+            f"optimizer param groups={len(optim.param_groups)})"
+        )
     optim.load_state_dict(checkpoint["optim"])
     scheduler.load_state_dict(checkpoint["scheduler"])
     if "gradnorm_queue" in checkpoint:
@@ -277,9 +300,10 @@ def load_resume_checkpoint(save_path, model, model_ema, optim, scheduler, gradno
     best_nll = checkpoint.get("best_nll", 1e8)
     _log_checkpoint_message(
         f"[INFO] Resumed from '{checkpoint_path}': next_epoch={next_epoch}, "
-        f"best_loss={best_loss:.4f}, best_rcloss={best_rcloss:.4f}, best_nll={best_nll:.4f}"
+        f"best_loss={best_loss:.4f}, best_rcloss={best_rcloss:.4f}, best_nll={best_nll:.4f}, "
+        f"encoders_released={encoders_released}"
     )
-    return next_epoch, best_loss, best_rcloss, best_nll
+    return next_epoch, best_loss, best_rcloss, best_nll, encoders_released
 
 
 def load_checkpoint(model, checkpoint_path, device):

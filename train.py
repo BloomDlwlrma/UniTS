@@ -110,11 +110,9 @@ def main():
     args = Args(**args)
     apply_finetune_defaults(args)
     validate_finetune_config(args)
-    if args_.resume_from is not None:
-        args.resume_from = args_.resume_from
-    else:
-        args.resume_from = getattr(args, 'resume_from', None)
-    startup_args = args
+    # resume_from is CLI-only (validated in validate_finetune_config); a config
+    # file value is rejected there rather than silently honoured.
+    args.resume_from = args_.resume_from
 
     if args.dynamic_type == 'egnn' and args.time_embed_dim != 1:
         raise ValueError("When use 'egnn', time_embed_dim should be 1")
@@ -403,10 +401,8 @@ def main():
     start_epoch = 0
     encoders_released = False
     if args.resume_from is not None:
-        start_epoch, best_loss, best_rcloss, best_nll = load_resume_checkpoint(
+        start_epoch, best_loss, best_rcloss, best_nll, encoders_released = load_resume_checkpoint(
             args.resume_from, model, model_ema, optim, scheduler, gradnorm_queue, args=args)
-        encoders_released = bool(startup_args.unfreeze_epoch is not None
-                                 and start_epoch > startup_args.unfreeze_epoch)
         if rank == 0:
             print(f"[INFO] Resuming from {args.resume_from}/last_full_model.pth at epoch {start_epoch} "
                   f"(best_loss={best_loss:.4f}, best_rcloss={best_rcloss:.4f}, best_nll={best_nll:.4f})")
@@ -444,9 +440,11 @@ def main():
             train_dataloader.sampler.set_epoch(epoch)
 
         # Progressive unfreezing: epoch k (= args.unfreeze_epoch) starts training
-        # the encoders frozen from the start. On resume past k the encoders are
-        # released at the first resumed epoch.
-        if args.unfreeze_epoch is not None and epoch >= args.unfreeze_epoch and not encoders_released:
+        # the encoders frozen from the start. On resume, encoders_released comes
+        # from the checkpoint, so an already-released run is not released twice
+        # (even when the resume config has unfreeze_epoch=null).
+        if (not encoders_released and args.unfreeze_epoch is not None
+                and epoch >= args.unfreeze_epoch):
             release_frozen_encoders(args, model, optim, scheduler)
             encoders_released = True
 

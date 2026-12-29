@@ -172,6 +172,14 @@ class ValidationErrorTests(unittest.TestCase):
             validate_finetune_config(args)
         return str(ctx.exception)
 
+    def test_resume_from_in_config_is_rejected(self):
+        msg = self.assertInvalid(resume_from="/some/run_dir")
+        self.assertIn("resume_from", msg)
+
+    def test_resume_from_none_in_config_is_allowed(self):
+        args = _make_args(resume_from=None)
+        validate_finetune_config(args)
+
     def test_bad_reduceonplateau_metric(self):
         msg = self.assertInvalid(reduceonplateau_metric="val_nll")
         self.assertIn("reduceonplateau_metric", msg)

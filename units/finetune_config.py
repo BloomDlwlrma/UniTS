@@ -41,6 +41,14 @@ def validate_finetune_config(args):
     metric = args.reduceonplateau_metric
     scheduler_type = str(getattr(args, "scheduler_type", "")).lower()
 
+    # resume_from is a CLI flag (--resume_from), never a config-file key: a
+    # stray key in a JSON/npy config would silently skip init_checkpoint.
+    if getattr(args, "resume_from", None) is not None:
+        raise ValueError(
+            "resume_from must be passed on the command line (--resume_from), not in the "
+            f"config file (got {args.resume_from!r})"
+        )
+
     if metric not in REDUCEONPLATEAU_METRICS:
         raise ValueError(
             f"Invalid reduceonplateau_metric {metric!r}; expected one of "
